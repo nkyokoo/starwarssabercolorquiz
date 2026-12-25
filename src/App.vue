@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { AnimatePresence, motion, MotionConfig } from 'motion-v'
+import { motion, MotionConfig, useReducedMotion } from 'motion-v'
 import { computed, nextTick, ref, watch, watchEffect } from 'vue'
 import { format, languageTag, useLightsaberQuiz, useMessages } from '.'
 import type { Locale } from '.'
@@ -81,11 +81,6 @@ const resultText = computed(() => {
   }
 })
 
-// A card that is still fading out belongs to an earlier question, so ignore it.
-function choose(questionId: string, optionId: string) {
-  if (currentQuestion.value?.id === questionId) answer(optionId)
-}
-
 // New questions slide in from the side you are heading toward.
 const direction = ref(1)
 let lastMove = 0
@@ -109,10 +104,12 @@ const formatPercent = computed(() => {
   return (percent: number) => formatter.format(percent / 100)
 })
 
+// A whole `transform`, unlike `y`, is animated by the graphics chip and stays smooth on phones.
+const reducedMotion = useReducedMotion()
 const rise = (delay = 0) => ({
-  initial: { opacity: 0, y: 24 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.5, delay },
+  initial: { opacity: 0, transform: `translateY(${reducedMotion.value ? 0 : 16}px)` },
+  animate: { opacity: 1, transform: 'translateY(0px)' },
+  transition: { duration: 0.3, delay },
 })
 
 // Move focus to the new heading so keyboard and screen reader users follow along.
@@ -140,11 +137,11 @@ watch([status, () => currentQuestion.value?.id], async () => {
       <div class="my-[clamp(16px,4.7dvh,48px)] flex h-[35px] w-full max-w-[728px] items-center">
         <SaberShowcase class="w-full [--size:12px]" />
       </div>
-      <motion.div class="grid max-w-full justify-center gap-[clamp(12px,2.4dvh,24px)] min-[480px]:flex min-[480px]:flex-wrap min-[480px]:gap-6" v-bind="rise(0.15)">
+      <motion.div class="grid max-w-full justify-center gap-[clamp(12px,2.4dvh,24px)] min-[480px]:flex min-[480px]:flex-wrap min-[480px]:gap-6" v-bind="rise(0.05)">
         <LanguagePicker class="max-[480px]:w-full" :label="ui.language" :locale="locale" :set-locale="pickLocale" />
         <BaseButton variant="start" class="min-w-[200px]" @click="start">{{ ui.start }}</BaseButton>
       </motion.div>
-      <motion.p class="mt-[clamp(16px,3.2dvh,32px)] max-w-[589px]" v-bind="rise(0.3)">
+      <motion.p class="mt-[clamp(16px,3.2dvh,32px)] max-w-[589px]" v-bind="rise(0.1)">
         {{ ui.disclaimer }}
         <template v-if="SOURCE_URL">
           {{ sourceText[0] }}<a :href="SOURCE_URL" class="text-accent underline hover:text-ink">GitHub</a>{{ sourceText[1] }}
@@ -166,16 +163,14 @@ watch([status, () => currentQuestion.value?.id], async () => {
       </div>
 
       <form @submit.prevent="goNext">
-        <AnimatePresence mode="wait">
-          <QuestionCard
-            :key="currentQuestion.id"
-            :question="currentQuestion"
-            :text="messages.questions[currentQuestion.id]!"
-            :selected="selectedOptionId"
-            :direction="slideFrom"
-            @choose="choose"
-          />
-        </AnimatePresence>
+        <QuestionCard
+          :key="currentQuestion.id"
+          :question="currentQuestion"
+          :text="messages.questions[currentQuestion.id]!"
+          :selected="selectedOptionId"
+          :direction="slideFrom"
+          @choose="answer"
+        />
         <div class="flex justify-between gap-3">
           <BaseButton
             type="button"
@@ -219,7 +214,7 @@ watch([status, () => currentQuestion.value?.id], async () => {
       </div>
 
       <div class="grid gap-8 md:grid-cols-[605fr_304fr]">
-        <motion.article class="min-w-0 text-body text-soft" v-bind="rise(0.3)">
+        <motion.article class="min-w-0 text-body text-soft" v-bind="rise(0.05)">
           <h1 ref="heading" tabindex="-1" class="text-result text-accent outline-none">
             {{ resultText.title }}
           </h1>
@@ -233,7 +228,7 @@ watch([status, () => currentQuestion.value?.id], async () => {
           </dl>
         </motion.article>
 
-        <motion.section class="min-w-0 text-body" aria-labelledby="ranking" v-bind="rise(0.45)">
+        <motion.section class="min-w-0 text-body" aria-labelledby="ranking" v-bind="rise(0.1)">
           <h2 id="ranking" class="text-accent">{{ ui.ranking }}</h2>
           <ol class="my-3 grid grid-cols-[minmax(clamp(60px,16dvw,82px),auto)_1fr_auto] gap-x-2.5 gap-y-2">
             <li
@@ -247,7 +242,7 @@ watch([status, () => currentQuestion.value?.id], async () => {
                 :hex="entry.color.hex"
                 :dark="entry.color.id === 'black'"
                 :length="entry.percent"
-                :delay="0.6 + index * 0.08"
+                :delay="0.2 + index * 0.04"
               />
               <span class="min-w-[clamp(46px,12dvw,60px)] text-end text-accent">{{ formatPercent(entry.percent) }}</span>
             </li>
