@@ -103,6 +103,9 @@ ${addresses.map((address) => `  <url><loc>${address}</loc></url>`).join('\n')}
 </urlset>
 `,
       })
+
+      // Crawlers only read robots.txt at the root of a domain.
+      if (new URL(home).pathname !== '/') return
       this.emitFile({
         type: 'asset',
         fileName: 'robots.txt',

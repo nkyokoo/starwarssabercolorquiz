@@ -32,11 +32,14 @@ Then open http://localhost:5173/, or an address such as http://localhost:5173/de
 
 ## Publish it
 
-1. Put the full address the quiz will have in `SITE_URL` in `vite.config.ts`.
+The quiz is at https://nkyokoo.github.io/starwarssabercolorquiz/.
+
+1. To publish your own version, put its full address in `SITE_URL` in `vite.config.ts`.
 2. Run `bun run build` and upload the contents of `dist` to any static web host. A subfolder works too.
 
-`SITE_URL` is empty for now. Without it the site works, but the build leaves out the preview
-image for shared links, the canonical and `hreflang` links, `sitemap.xml` and `robots.txt`.
+If `SITE_URL` is empty the site still works, but the build leaves out the preview image for shared
+links, the canonical and `hreflang` links, and `sitemap.xml`. It makes a `robots.txt` only for a
+site at the root of a domain, because crawlers do not read one in a subfolder.
 
 Every language has its own page, such as `/de/` or `/pt-BR/`. The main address shows the language
 the visitor picked before, or else the browser's. Picking a language changes the address without a
