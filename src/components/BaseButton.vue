@@ -6,8 +6,8 @@ withDefaults(defineProps<{ variant?: 'button' | 'start' | 'link' }>(), { variant
 const surface = 'min-h-[38px] py-1 text-ink enabled:hover:brightness-150 transition-[filter]'
 const variants = {
   button: `${surface} surface-button disabled:surface-disabled disabled:text-ink/34`,
-  start: `${surface} surface-button surface-wide px-[23px] text-xl`,
-  link: 'min-h-[25px] text-start text-xl text-accent underline underline-offset-3 hover:text-ink',
+  start: `${surface} surface-button surface-wide px-[23px] text-action`,
+  link: 'min-h-[25px] text-start text-action text-accent underline underline-offset-3 hover:text-ink',
 }
 </script>
 

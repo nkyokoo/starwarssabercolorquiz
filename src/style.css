@@ -13,11 +13,24 @@
      Rajdhani Hindi and Changa Arabic. Chinese, Japanese and Korean use the system font. */
   --font-sans: Audiowide, Play, 'Chakra Petch', Rajdhani, Changa, 'Segoe UI', sans-serif;
 
+  /* Text that grows with the screen, up to the size in the design. The rem part keeps it
+     zoomable and follows the text size set in the browser. */
+  --text-title: clamp(1.625rem, 1.1rem + 2.6dvw, 2.5rem);
+  --text-question: clamp(1.1875rem, 0.85rem + 2dvw, 1.875rem);
+  --text-result: clamp(1.375rem, 1.1rem + 1.6dvw, 1.75rem);
+  --text-option: clamp(0.9375rem, 0.75rem + 1dvw, 1.25rem);
+  --text-action: clamp(1rem, 0.8rem + 1dvw, 1.25rem);
+  --text-body: clamp(1rem, 0.9rem + 0.45dvw, 1.125rem);
+
+  /* Space that shrinks with the screen, down from the size in the design. */
+  --spacing-gutter: clamp(14px, 4dvw, 20px);
+  --spacing-top: clamp(12px, 31dvh - 214px, 104px);
+  --spacing-gap: clamp(8px, 1.6dvh, 16px);
+
   /* The design uses each font's own line height at every text size. */
   --text-sm--line-height: normal;
   --text-base--line-height: normal;
   --text-lg--line-height: normal;
-  --text-xl--line-height: normal;
 
   /* Only seen when the browser cannot draw the starfield, see components/StarField.vue. */
   --background-image-stars:
@@ -26,6 +39,9 @@
     radial-gradient(1.5px 1.5px at 230px 190px, #fff8, transparent),
     radial-gradient(1px 1px at 80px 240px, #fff5, transparent);
 }
+
+/* A phone held sideways. */
+@custom-variant sideways (@media (orientation: landscape) and (height < 500px));
 
 /* Inline, because --blade is set on each saber and not on the page. */
 @theme inline {
@@ -55,7 +71,9 @@
 }
 @utility surface-option {
   border: 1px solid --alpha(var(--color-control) / 70%);
-  border-radius: 27.5px 0 41px / 34.5px 0 28.5px;
+  border-radius:
+    clamp(15px, 3.6dvw, 27.5px) 0 clamp(22px, 5.4dvw, 41px) /
+    clamp(19px, 4.5dvw, 34.5px) 0 clamp(15px, 3.8dvw, 28.5px);
   corner-shape: bevel;
   background-color: --alpha(var(--color-control) / 21%);
   box-shadow:

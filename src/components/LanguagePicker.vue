@@ -23,7 +23,7 @@ async function pick(event: Event) {
       :aria-label="label"
       :value="locale"
       translate="no"
-      class="surface-button surface-wide field-sizing-content h-[38px] max-w-full min-w-[194px] cursor-pointer appearance-none ps-[51px] pe-[45px] text-xl text-ink max-sm:text-base outline-offset-5 outline-accent hover:brightness-150 focus-visible:outline-2"
+      class="surface-button surface-wide field-sizing-content h-[38px] w-full max-w-full min-w-[194px] cursor-pointer appearance-none ps-[clamp(44px,13dvw,51px)] pe-[clamp(30px,10dvw,45px)] text-action text-ink outline-offset-5 outline-accent hover:brightness-150 focus-visible:outline-2"
       @change="pick"
     >
       <option

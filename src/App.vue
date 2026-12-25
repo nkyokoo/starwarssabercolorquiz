@@ -130,21 +130,21 @@ watch([status, () => currentQuestion.value?.id], async () => {
   <MotionConfig v-if="isReady" reduced-motion="user">
     <main
       v-if="status === 'idle'"
-      class="mx-auto flex w-full max-w-[880px] flex-col items-center px-5 pt-[clamp(56px,15vh,154px)] pb-16 text-center"
+      class="mx-auto flex w-full max-w-[880px] flex-col items-center px-gutter pt-[clamp(24px,15dvh,154px)] pb-[clamp(16px,6dvh,64px)] text-center"
     >
       <motion.div v-bind="rise()">
-        <h1 ref="heading" tabindex="-1" class="text-[clamp(28px,5vw,40px)] text-balance outline-none">
+        <h1 ref="heading" tabindex="-1" class="text-title text-balance outline-none">
           {{ ui.introTitle }}
         </h1>
       </motion.div>
-      <div class="my-12 flex h-[35px] w-full max-w-[728px] items-center">
+      <div class="my-[clamp(16px,4.7dvh,48px)] flex h-[35px] w-full max-w-[728px] items-center">
         <SaberShowcase class="w-full [--size:12px]" />
       </div>
-      <motion.div class="flex max-w-full flex-wrap justify-center gap-6" v-bind="rise(0.15)">
-        <LanguagePicker :label="ui.language" :locale="locale" :set-locale="pickLocale" />
+      <motion.div class="grid max-w-full justify-center gap-[clamp(12px,2.4dvh,24px)] min-[480px]:flex min-[480px]:flex-wrap min-[480px]:gap-6" v-bind="rise(0.15)">
+        <LanguagePicker class="max-[480px]:w-full" :label="ui.language" :locale="locale" :set-locale="pickLocale" />
         <BaseButton variant="start" class="min-w-[200px]" @click="start">{{ ui.start }}</BaseButton>
       </motion.div>
-      <motion.p class="mt-8 max-w-[589px]" v-bind="rise(0.3)">
+      <motion.p class="mt-[clamp(16px,3.2dvh,32px)] max-w-[589px]" v-bind="rise(0.3)">
         {{ ui.disclaimer }}
         <template v-if="SOURCE_URL">
           {{ sourceText[0] }}<a :href="SOURCE_URL" class="text-accent underline hover:text-ink">GitHub</a>{{ sourceText[1] }}
@@ -154,15 +154,15 @@ watch([status, () => currentQuestion.value?.id], async () => {
 
     <main
       v-else-if="currentQuestion"
-      class="mx-auto w-full max-w-[820px] px-5 pt-[clamp(24px,10vh,104px)] pb-16"
+      class="mx-auto w-full max-w-[820px] px-gutter pt-top pb-[clamp(12px,6dvh,64px)]"
     >
       <LanguagePicker class="ms-auto" :label="ui.language" :locale="locale" :set-locale="pickLocale" />
-      <p class="mt-4 flex flex-wrap justify-between gap-x-4 gap-y-1 text-[clamp(17px,2.6vw,20px)] text-accent">
+      <p class="mt-gap flex flex-wrap justify-between gap-x-4 gap-y-1 text-option text-accent">
         <span>{{ messages.chapters[currentQuestion.chapter] }}</span>
         <span>{{ format(ui.progress, { current: progress.current, total: progress.total }) }}</span>
       </p>
-      <div class="my-4 flex h-[35px] max-w-[728px] items-center">
-        <SaberBlade class="w-full [--size:12px]" :hex="NEUTRAL_BLADE" :length="progress.percent" />
+      <div class="my-gap flex h-[clamp(18px,3.5dvh,35px)] max-w-[728px] items-center">
+        <SaberBlade class="w-full [--size:clamp(9px,2.4dvw,12px)]" :hex="NEUTRAL_BLADE" :length="progress.percent" />
       </div>
 
       <form @submit.prevent="goNext">
@@ -179,7 +179,7 @@ watch([status, () => currentQuestion.value?.id], async () => {
         <div class="flex justify-between gap-3">
           <BaseButton
             type="button"
-            class="min-w-[125px] px-[clamp(19px,4vw,34px)] text-xl"
+            class="min-w-[125px] px-[clamp(19px,4dvw,34px)] text-action"
             :disabled="!canGoBack"
             @click="goBack"
           >
@@ -187,7 +187,7 @@ watch([status, () => currentQuestion.value?.id], async () => {
           </BaseButton>
           <BaseButton
             type="submit"
-            class="min-w-[125px] px-[clamp(19px,4vw,34px)] text-xl"
+            class="min-w-[125px] px-[clamp(19px,4dvw,34px)] text-action"
             :disabled="!canGoNext"
           >
             {{ isLastQuestion ? ui.seeResult : ui.next }}
@@ -195,32 +195,32 @@ watch([status, () => currentQuestion.value?.id], async () => {
         </div>
       </form>
 
-      <p v-if="confirmingRestart" class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-xl text-soft">
+      <p v-if="confirmingRestart" class="mt-gap flex flex-wrap gap-x-6 gap-y-2 text-action text-soft">
         {{ ui.restartWarning }}
         <BaseButton variant="link" @click="reset">{{ ui.restartConfirm }}</BaseButton>
         <BaseButton variant="link" @click="confirmingRestart = false">{{ ui.restartCancel }}</BaseButton>
       </p>
-      <BaseButton v-else variant="link" class="mt-4" @click="confirmingRestart = true">
+      <BaseButton v-else variant="link" class="mt-gap" @click="confirmingRestart = true">
         {{ ui.restart }}
       </BaseButton>
     </main>
 
     <main
       v-else-if="result && resultText"
-      class="mx-auto w-full max-w-[981px] px-5 pt-[clamp(24px,10vh,104px)] pb-16"
+      class="mx-auto w-full max-w-[981px] px-gutter pt-top pb-[clamp(12px,6dvh,64px)]"
     >
       <LanguagePicker class="ms-auto" :label="ui.language" :locale="locale" :set-locale="pickLocale" />
-      <div class="mx-auto my-4 flex h-[78.5px] max-w-[764px] items-center">
+      <div class="mx-auto my-gap flex h-[clamp(48px,7.7dvh,78.5px)] max-w-[764px] items-center">
         <SaberBlade
-          class="w-full [--size:clamp(12px,2.4vw,18px)]"
+          class="w-full [--size:clamp(12px,2.4dvw,18px)]"
           :hex="result.color.hex"
           :dark="result.color.id === 'black'"
         />
       </div>
 
       <div class="grid gap-8 md:grid-cols-[605fr_304fr]">
-        <motion.article class="min-w-0 text-lg text-soft" v-bind="rise(0.3)">
-          <h1 ref="heading" tabindex="-1" class="text-[28px] text-accent outline-none">
+        <motion.article class="min-w-0 text-body text-soft" v-bind="rise(0.3)">
+          <h1 ref="heading" tabindex="-1" class="text-result text-accent outline-none">
             {{ resultText.title }}
           </h1>
           <p class="my-3">{{ resultText.traits }}</p>
@@ -233,23 +233,23 @@ watch([status, () => currentQuestion.value?.id], async () => {
           </dl>
         </motion.article>
 
-        <motion.section class="min-w-0 text-lg" aria-labelledby="ranking" v-bind="rise(0.45)">
+        <motion.section class="min-w-0 text-body" aria-labelledby="ranking" v-bind="rise(0.45)">
           <h2 id="ranking" class="text-accent">{{ ui.ranking }}</h2>
-          <ol class="my-3 grid grid-cols-[minmax(82px,auto)_1fr_auto] gap-x-2.5 gap-y-2">
+          <ol class="my-3 grid grid-cols-[minmax(clamp(60px,16dvw,82px),auto)_1fr_auto] gap-x-2.5 gap-y-2">
             <li
               v-for="(entry, index) in result.ranking"
               :key="entry.color.id"
-              class="col-span-3 grid min-h-[38px] grid-cols-subgrid items-center"
+              class="col-span-3 grid min-h-[clamp(28px,3.75dvh,38px)] grid-cols-subgrid items-center"
             >
               <span class="text-soft">{{ messages.colors[entry.color.id].name }}</span>
               <SaberBlade
-                class="[--size:8px]"
+                class="[--size:clamp(6px,1.6dvw,8px)]"
                 :hex="entry.color.hex"
                 :dark="entry.color.id === 'black'"
                 :length="entry.percent"
                 :delay="0.6 + index * 0.08"
               />
-              <span class="min-w-[60px] text-end text-accent">{{ formatPercent(entry.percent) }}</span>
+              <span class="min-w-[clamp(46px,12dvw,60px)] text-end text-accent">{{ formatPercent(entry.percent) }}</span>
             </li>
           </ol>
           <p class="mb-4 text-sm text-soft">{{ ui.rankingNote }}</p>

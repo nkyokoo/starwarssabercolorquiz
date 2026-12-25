@@ -63,5 +63,6 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <canvas v-if="!failed" ref="canvas" class="pointer-events-none fixed inset-0 -z-10 size-full" aria-hidden="true" />
+  <!-- As tall as the screen without the browser's bars, so the stars don't rescale when the bars move. -->
+  <canvas v-if="!failed" ref="canvas" class="pointer-events-none fixed inset-x-0 top-0 -z-10 h-lvh w-full" aria-hidden="true" />
 </template>
