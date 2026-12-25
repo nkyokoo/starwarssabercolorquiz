@@ -1,0 +1,408 @@
+{
+  "ui": {
+    "pageTitle": "Test del sable láser",
+    "pageDescription": "Responde a 30 preguntas y descubre cuál de los 8 colores de sable láser va con tu personalidad. Un test gratuito y no oficial para fans de Star Wars.",
+    "language": "Idioma",
+    "introTitle": "¿De qué color es tu sable láser?",
+    "disclaimer": "Los colores se inspiran en el universo de Star Wars. El test hace lo posible por encontrar el tuyo, pero recuerda que es solo una estimación.",
+    "sourceCode": "Puedes encontrar el código en {link}.",
+    "start": "Empezar el test",
+    "progress": "Pregunta {current} de {total}",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "seeResult": "Ver tu sable láser",
+    "restart": "Empezar de nuevo",
+    "restartWarning": "Se borrarán tus respuestas.",
+    "restartConfirm": "Borrar y empezar de nuevo",
+    "restartCancel": "Seguir",
+    "closeSecond": "{traits}, {touch}",
+    "strength": "Tu fortaleza",
+    "challenge": "Tu reto",
+    "lore": "La historia",
+    "wielders": "Lo llevaron",
+    "legends": "{name} (Legends)",
+    "ranking": "Tu afinidad con cada color",
+    "rankingNote": "Cada color se puntúa por separado, así que no suman 100 %.",
+    "again": "Repetir el test"
+  },
+  "chapters": {
+    "gathering": "La Reunión",
+    "temple": "El Templo Jedi",
+    "cloneWars": "Las Guerras Clon",
+    "fall": "La caída de la Orden",
+    "rebellion": "La Rebelión",
+    "destiny": "Tu destino"
+  },
+  "colors": {
+    "blue": {
+      "name": "Azul",
+      "title": "El Guardián",
+      "traits": "valentía, lealtad, principios",
+      "touch": "con un toque de azul",
+      "description": "Das un paso al frente cuando otros retroceden. Como los Guardianes Jedi, ves tu hoja como un escudo para los demás, y cumples tu palabra aunque te cueste.",
+      "strength": "Mantienes la firmeza cuando más importa.",
+      "challenge": "Llevas cargas que nunca fueron solo tuyas.",
+      "lore": "El azul es uno de los colores más comunes entre los Jedi. En Legends es el color de los Guardianes Jedi, dedicados al combate y a la defensa de los demás."
+    },
+    "green": {
+      "name": "Verde",
+      "title": "El Cónsul",
+      "traits": "paciencia, sabiduría, empatía",
+      "touch": "con un toque de verde",
+      "description": "Buscas comprender antes que ganar. Como los Cónsules Jedi, confías más en la Fuerza que en la hoja, y muchas veces calmas una sala solo con estar en ella.",
+      "strength": "Ves a la persona detrás del problema.",
+      "challenge": "Puedes esperar tanto a tenerlo claro que el momento se escapa.",
+      "lore": "El verde es, junto al azul, el color más visto entre los Jedi. En Legends es el color de los Cónsules Jedi, que preferían la diplomacia y el estudio de la Fuerza."
+    },
+    "purple": {
+      "name": "Morado",
+      "title": "El Equilibrista",
+      "traits": "complejidad, intensidad, independencia",
+      "touch": "con un toque de morado",
+      "description": "Te mueves con soltura cerca de la línea entre la luz y la oscuridad. Conoces tus propias sombras y sabes aprovecharlas, sigues tu propio código y dices lo que otros solo piensan.",
+      "strength": "Puedes sostener dos verdades a la vez.",
+      "challenge": "Mantienes a la gente a distancia y luego te preguntas por qué la sientes lejos.",
+      "lore": "El morado es raro. Su portador más famoso, Mace Windu, luchaba con Vaapad, una forma que convierte la oscuridad interior en un arma de la luz. Los fans suelen verlo como un equilibrio entre ambos lados."
+    },
+    "yellow": {
+      "name": "Amarillo",
+      "title": "El Centinela",
+      "traits": "ingenio, curiosidad, precisión",
+      "touch": "con un toque de amarillo",
+      "description": "Quieres saber cómo funcionan las cosas de verdad. Como los Centinelas Jedi, combinas la Fuerza con habilidades prácticas, y resuelves con preparación lo que otros intentan resolver a la fuerza.",
+      "strength": "Casi siempre tienes un plan, y otro de repuesto.",
+      "challenge": "Te fías antes de las pruebas que de tu corazón.",
+      "lore": "Los Guardias enmascarados del Templo Jedi llevaban hojas amarillas, y Rey construyó la suya. En Legends es el color de los Centinelas Jedi, que unían la Fuerza con habilidades como la tecnología y el sigilo."
+    },
+    "orange": {
+      "name": "Naranja",
+      "title": "El Buscador",
+      "traits": "calidez, espontaneidad, optimismo",
+      "touch": "con un toque de naranja",
+      "description": "Sigues a la Fuerza adonde te lleve y haces amistades por el camino. Como los Buscadores, confías más en tu propia senda que en las instrucciones de una misión, y te ríes cuando las probabilidades están en contra.",
+      "strength": "Haces más ligeros los días duros de quienes te rodean.",
+      "challenge": "A veces saltas antes de mirar dónde vas a caer.",
+      "lore": "El naranja es muy raro y no tiene un significado fijo en el canon. Este test lo relaciona con los Buscadores (Wayseekers), Jedi que viajan por su cuenta adonde los guía la Fuerza, en lugar de recibir órdenes del Consejo."
+    },
+    "red": {
+      "name": "Rojo",
+      "title": "El Sith",
+      "traits": "pasión, determinación, audacia",
+      "touch": "con un toque de rojo",
+      "description": "Lo sientes todo al máximo y lo conviertes en poder. Sabes lo que quieres, lo dices, y los obstáculos suelen lamentar haberse cruzado contigo. A través de la pasión obtienes fuerza.",
+      "strength": "Tu voluntad mueve lo que nadie más podría mover.",
+      "challenge": "Puedes ganar la lucha y perder a las personas por las que luchabas.",
+      "lore": "Los cristales kyber no son rojos por naturaleza. Quien usa el lado oscuro vierte ira, miedo y odio en un cristal hasta que «sangra» y se vuelve rojo."
+    },
+    "white": {
+      "name": "Blanco",
+      "title": "El Sanador",
+      "traits": "serenidad, perdón, autocontrol",
+      "touch": "con un toque de blanco",
+      "description": "Has pasado por mucho y elegiste volverte más amable. Como Ahsoka, respondes a tu conciencia antes que a cualquier orden, y reparas lo que otros dejan roto.",
+      "strength": "Sabes soltar sin rendirte.",
+      "challenge": "Te retiras cuando podrías pedir ayuda.",
+      "lore": "Tras dejar la Orden Jedi, Ahsoka Tano derrotó a un Inquisidor y purificó los cristales del sable láser rojo de este. Ya sanados, se volvieron blancos."
+    },
+    "black": {
+      "name": "Negro",
+      "title": "El Mand'alor",
+      "traits": "estrategia, autoridad, ambición",
+      "touch": "con un toque de negro",
+      "description": "Tu hoja es el Sable Oscuro, y lo tuyo es liderar. Piensas varios pasos por delante, asumes la responsabilidad del resultado y construyes cosas hechas para durar.",
+      "strength": "La gente te mira cuando nadie sabe qué hacer.",
+      "challenge": "Te cuesta compartir el control, incluso con quienes se lo han ganado.",
+      "lore": "El Sable Oscuro, único en su clase, fue creado por Tarre Vizsla, el primer Jedi mandaloriano. Se convirtió en símbolo del derecho a gobernar Mandalore y, por tradición, se gana en combate."
+    }
+  },
+  "wielders": {
+    "obiWanKenobi": "Obi-Wan Kenobi",
+    "anakinSkywalker": "Anakin Skywalker",
+    "yoda": "Yoda",
+    "quiGonJinn": "Qui-Gon Jinn",
+    "lukeSkywalker": "Luke Skywalker",
+    "maceWindu": "Mace Windu",
+    "jediTempleGuards": "Guardias del Templo Jedi",
+    "rey": "Rey",
+    "yaddle": "Yaddle",
+    "ploKoon": "Plo Koon",
+    "darthVader": "Darth Vader",
+    "darthMaul": "Darth Maul",
+    "ahsokaTano": "Ahsoka Tano",
+    "tarreVizsla": "Tarre Vizsla",
+    "boKatanKryze": "Bo-Katan Kryze",
+    "dinDjarin": "Din Djarin"
+  },
+  "questions": {
+    "q01": {
+      "text": "Entras en la cueva de cristal de Ilum para encontrar tu cristal kyber. ¿Cómo buscas?",
+      "options": {
+        "a": "Llevo un ritmo constante y estoy pendiente de los demás iniciados.",
+        "b": "Me detengo, respiro y dejo que el cristal me llame.",
+        "c": "Tomo el túnel oscuro que todos los demás evitaron.",
+        "d": "Corro hacia la llamada antes de que se apague."
+      }
+    },
+    "q02": {
+      "text": "La entrada de la cueva se está congelando y otro iniciado sigue dentro. ¿Qué haces?",
+      "options": {
+        "a": "Mandar a todos los demás lejos y encargarme sin ayuda.",
+        "b": "Buscar algo con que mantener abierto el hielo y ganar tiempo.",
+        "c": "Volver a entrar sin pensarlo dos veces.",
+        "d": "Llamarlo con calma y guiarlo de vuelta con mi voz."
+      }
+    },
+    "q03": {
+      "text": "La cueva te muestra una visión de tu mayor miedo. ¿Qué ves?",
+      "options": {
+        "a": "A alguien que siguió mi consejo y acabó destruido por ello.",
+        "b": "A mí, teniendo que convertirme en alguien que no soy.",
+        "c": "A mí, llegando demasiado tarde para salvar a mis amigos.",
+        "d": "A mí, sin ningún poder."
+      }
+    },
+    "q04": {
+      "text": "Huyang, el viejo droide que enseña a construir sables láser, abre sus cajones de piezas. ¿Qué construyes?",
+      "options": {
+        "a": "Una empuñadura sencilla y ligera, sin nada de más.",
+        "b": "Una empuñadura imponente que exige respeto.",
+        "c": "Una empuñadura precisa, ajustada hasta que encaja cada pieza.",
+        "d": "Una empuñadura con una pequeña pieza intercambiada con cada uno de mis amigos."
+      }
+    },
+    "q05": {
+      "text": "Tu cristal zumba en tu mano. ¿Qué parece decir?",
+      "options": {
+        "a": "«Crece, y ayuda a otros a crecer».",
+        "b": "«Resiste donde otros no pueden».",
+        "c": "«Otros te seguirán».",
+        "d": "«No te contengas nunca»."
+      }
+    },
+    "q06": {
+      "text": "¿Qué parte del Templo Jedi de Coruscant se convierte en tu favorita?",
+      "options": {
+        "a": "Una torre tranquila, muy por encima del tráfico.",
+        "b": "El comedor, lleno de ruido y amigos.",
+        "c": "Los niveles más bajos, donde se guardan los viejos secretos.",
+        "d": "Los Archivos, incluso las partes para las que necesito permiso."
+      }
+    },
+    "q07": {
+      "text": "¿Qué forma de combate con sable láser quieres dominar?",
+      "options": {
+        "a": "Ataru. Acrobática, sorprendente y siempre en movimiento.",
+        "b": "Soresu. Una defensa tan cerrada que nada la atraviesa.",
+        "c": "Vaapad. Canaliza tu propia oscuridad sin ceder ante ella.",
+        "d": "Niman. Tranquila y equilibrada, con espacio para la Fuerza."
+      }
+    },
+    "q08": {
+      "text": "Lideras a un grupo de iniciados en una batalla de práctica. ¿Cómo la planteas?",
+      "options": {
+        "a": "Me importa más que nadie salga herido que quién gane.",
+        "b": "Ataco de inmediato, antes de que el otro bando se prepare.",
+        "c": "Doy a cada cual una posición y una orden clara.",
+        "d": "Convierto la propia sala de entrenamiento en una trampa."
+      }
+    },
+    "q09": {
+      "text": "El Código Jedi dice: «No hay emoción, hay paz». ¿Qué opinas?",
+      "options": {
+        "a": "La paz es algo que debo encontrar por mi cuenta. No basta con recitarla.",
+        "b": "La paz es una mentira. La pasión es lo que me da fuerza.",
+        "c": "La paz viene de entender las emociones, no de enterrarlas.",
+        "d": "Puedo sentirlo todo y aun así cumplir mi deber con los demás."
+      }
+    },
+    "q10": {
+      "text": "El Consejo Jedi prohíbe una misión en la que crees. ¿Qué haces?",
+      "options": {
+        "a": "Sigo la voluntad de la Fuerza, aunque el Consejo no esté de acuerdo.",
+        "b": "Voy de todos modos si mis amigos están en peligro.",
+        "c": "Pregunto sus motivos y luego investigo por mi cuenta con discreción.",
+        "d": "Asciendo hasta que esas decisiones me correspondan."
+      }
+    },
+    "q11": {
+      "text": "¿Qué dicen de ti tus soldados clon?",
+      "options": {
+        "a": "«En la batalla, primero en entrar y último en salir: nuestro general».",
+        "b": "«Nuestro general se sabe nuestros nombres, y escucha».",
+        "c": "«Nadie sabe nunca qué piensa nuestro general».",
+        "d": "«El plan de nuestro general siempre es cargar»."
+      }
+    },
+    "q12": {
+      "text": "Un ejército de droides separatistas rodea una aldea. ¿Cuál es tu plan?",
+      "options": {
+        "a": "Enfrentarme cara a cara a su comandante y acabar allí.",
+        "b": "Sabotear la señal que controla a los droides.",
+        "c": "Robar uno de sus tanques e improvisar.",
+        "d": "Sacar a los aldeanos por los viejos túneles, sin luchar."
+      }
+    },
+    "q13": {
+      "text": "Tu Padawan desobedece una orden y eso salva vidas. ¿Qué le dices?",
+      "options": {
+        "a": "«Cuéntame cómo lo supiste».",
+        "b": "«Confía en ese instinto, aunque yo no esté de acuerdo».",
+        "c": "«Me llenas de orgullo. La próxima vez, llévame contigo».",
+        "d": "«Bien. Lo que cuenta es ganar»."
+      }
+    },
+    "q14": {
+      "text": "Tienes una noche libre en Coruscant. ¿Dónde te encontramos?",
+      "options": {
+        "a": "En algún sitio donde nadie sepa que soy Jedi.",
+        "b": "En el Senado, con quienes tienen el poder de verdad.",
+        "c": "En el hangar, ajustando mi caza con mi astromecánico.",
+        "d": "En el 79's, de fiesta con los clones."
+      }
+    },
+    "q15": {
+      "text": "Capturas a un líder separatista. ¿Cómo consigues que hable?",
+      "options": {
+        "a": "Comparto una comida con él y le pregunto por su hogar.",
+        "b": "Le prometo un juicio justo, y lo digo en serio.",
+        "c": "Le ofrezco un trato que sirve a mi plan a largo plazo.",
+        "d": "Le dejo ver mi ira."
+      }
+    },
+    "q16": {
+      "text": "La Orden 66 ha destruido la Orden Jedi. ¿Dónde te escondes?",
+      "options": {
+        "a": "En una luna remota, ayudando en silencio a sus habitantes.",
+        "b": "En una nave de contrabandistas, con una tripulación que se vuelve mi familia.",
+        "c": "En los bajos fondos, a la vista de todos entre los cazarrecompensas.",
+        "d": "En ruinas antiguas, salvando lo que queda del saber de los Jedi."
+      }
+    },
+    "q17": {
+      "text": "¿Qué conservas de tu vida como Jedi?",
+      "options": {
+        "a": "Las historias, y mi talento para salir de apuros.",
+        "b": "Mi juramento. Sigue valiendo, aunque ya no haya Orden.",
+        "c": "Mi sable láser, oculto pero siempre a mano.",
+        "d": "La meditación diaria. La Fuerza sigue conmigo."
+      }
+    },
+    "q18": {
+      "text": "Encuentras un holocrón Sith. ¿Qué haces con él?",
+      "options": {
+        "a": "Dejarlo cerrado y ayudar a sanar el lugar que ha envenenado.",
+        "b": "Abrirlo. El poder es poder.",
+        "c": "Guardarlo bajo llave y vigilarlo yo, para que nadie más lo use.",
+        "d": "Estudiarlo con mucho cuidado. Quiero saber cómo funciona."
+      }
+    },
+    "q19": {
+      "text": "Un Inquisidor da contigo. ¿Qué haces?",
+      "options": {
+        "a": "Desarmarlo y luego sanar los cristales de su hoja.",
+        "b": "Luchar hasta el final. Ha elegido el objetivo equivocado.",
+        "c": "Hablarle al Jedi que fue una vez.",
+        "d": "Alejarlo de la gente que me dio refugio."
+      }
+    },
+    "q20": {
+      "text": "Tu antiguo maestro se ha pasado al lado oscuro. ¿Cómo te enfrentas a él?",
+      "options": {
+        "a": "Admito que entiendo por qué cayó, y por qué yo no.",
+        "b": "Le recuerdo los buenos tiempos. Me niego a darlo por perdido.",
+        "c": "Averiguo qué lo hizo cambiar antes de actuar.",
+        "d": "Lo derroto. El alumno tiene que superar al maestro."
+      }
+    },
+    "q21": {
+      "text": "Te unes a la Alianza Rebelde. ¿Qué trabajo eliges?",
+      "options": {
+        "a": "Proteger los convoyes de refugiados.",
+        "b": "Aconsejar a los líderes y mantener viva la esperanza.",
+        "c": "Espiar, con solo un nombre en clave.",
+        "d": "Pilotar el primer caza de cada ataque."
+      }
+    },
+    "q22": {
+      "text": "Tu hiperimpulsor falla mientras se acerca un destructor estelar. ¿Qué haces?",
+      "options": {
+        "a": "Llamar al destructor y engañar a su capitán.",
+        "b": "Desviar la energía y arreglarlo. Conozco esta nave.",
+        "c": "Volar directo al campo de asteroides más cercano.",
+        "d": "Calmar a la tripulación y confiar en la Fuerza."
+      }
+    },
+    "q23": {
+      "text": "Una patrulla de soldados de asalto exige que entregues a un niño asustado. ¿Cómo respondes?",
+      "options": {
+        "a": "Uso un suave truco mental y la patrulla sigue su camino.",
+        "b": "Finjo aceptar y luego desaparezco con el niño.",
+        "c": "Me pongo delante del niño y enciendo mi sable láser.",
+        "d": "Me aseguro de que esa patrulla no vuelva a amenazar a nadie."
+      }
+    },
+    "q24": {
+      "text": "La misión fracasó y el Imperio venció. ¿Cómo pasas la noche?",
+      "options": {
+        "a": "A solas bajo las estrellas, dejando que la pena me atraviese.",
+        "b": "Planeando el golpe que se lo hará pagar.",
+        "c": "Repasando la misión hasta dar con el error.",
+        "d": "Junto al fuego con todos, contando historias de quienes perdimos."
+      }
+    },
+    "q25": {
+      "text": "El Imperio ataca la Base Eco en Hoth. ¿Por qué o por quién vuelves a entrar?",
+      "options": {
+        "a": "Por los tauntauns que todos los demás olvidaron.",
+        "b": "Por cualquiera que siga dentro, por peligroso que sea.",
+        "c": "Por los planes de batalla. Sin ellos perdemos la guerra.",
+        "d": "Por nada. Me quedo a enfrentarme a quien dirige el ataque."
+      }
+    },
+    "q26": {
+      "text": "La guerra ha terminado. ¿Dónde te instalas?",
+      "options": {
+        "a": "En un templo en montañas nevadas, abierto a quien necesite sanar.",
+        "b": "En una aldea en las copas de los árboles de Endor, donde la fiesta nunca acaba del todo.",
+        "c": "En Nar Shaddaa, donde las luces de la ciudad no se apagan nunca.",
+        "d": "En un taller lleno de droides, mapas estelares y proyectos a medio hacer."
+      }
+    },
+    "q27": {
+      "text": "La Fuerza te muestra una visión oscura del futuro. ¿Qué haces?",
+      "options": {
+        "a": "Partir en busca del lugar que me mostró.",
+        "b": "Prepararme para defender a las personas que vi en ella.",
+        "c": "Mirar más hondo, incluso en las partes que me asustan.",
+        "d": "Dejarla estar. El futuro siempre está en movimiento."
+      }
+    },
+    "q28": {
+      "text": "Un Lord Sith se ofrece a enseñarte. ¿Qué te tienta más?",
+      "options": {
+        "a": "Muy poco. He visto lo que cuesta el lado oscuro.",
+        "b": "La libertad de sentirlo todo sin pedir perdón.",
+        "c": "El poder de acabar con el caos y traer orden.",
+        "d": "Los secretos que ningún Jedi compartiría jamás."
+      }
+    },
+    "q29": {
+      "text": "Un holocrón hablará de ti a los futuros Jedi. ¿Qué debería decir?",
+      "options": {
+        "a": "«Dejó el camino que le dieron y encontró uno mejor».",
+        "b": "«Nadie pudo derrotar a esta leyenda».",
+        "c": "«Sus enseñanzas aún nos guían».",
+        "d": "«Dio la cara cuando hacía falta»."
+      }
+    },
+    "q30": {
+      "text": "Ha llegado la paz, y enciendes tu sable láser una vez más. ¿Qué sientes?",
+      "options": {
+        "a": "La luz y la oscuridad en mí, por fin en equilibrio.",
+        "b": "Alegría, como si acabara de encontrarme con un viejo amigo.",
+        "c": "Una certeza tranquila. El trabajo ha dado sus frutos.",
+        "d": "Destino. Siempre iba a ser para mí."
+      }
+    }
+  }
+}

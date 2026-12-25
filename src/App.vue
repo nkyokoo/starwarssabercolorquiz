@@ -1,0 +1,261 @@
+<script setup lang="ts">
+import { AnimatePresence, motion, MotionConfig } from 'motion-v'
+import { computed, nextTick, ref, watch, watchEffect } from 'vue'
+import { format, languageTag, useLightsaberQuiz, useMessages } from '.'
+import type { Locale } from '.'
+import BaseButton from './components/BaseButton.vue'
+import LanguagePicker from './components/LanguagePicker.vue'
+import QuestionCard from './components/QuestionCard.vue'
+import SaberBlade from './components/SaberBlade.vue'
+import SaberShowcase from './components/SaberShowcase.vue'
+import StarField from './components/StarField.vue'
+
+const {
+  status, currentQuestion, selectedOptionId, progress, canGoBack, canGoNext,
+  isLastQuestion, result, start, answer, next, back, reset,
+} = useLightsaberQuiz({ shuffle: 'options', storageKey: 'lightsaber-quiz' })
+
+const heading = ref<HTMLElement | null>(null)
+const confirmingRestart = ref(false)
+
+/** Where the code can be found. The start screen leaves the sentence out while this is empty. */
+const SOURCE_URL = 'https://github.com/nkyokoo/starwarssabercolorquiz'
+
+// The blade grows with every answer. It stays neutral so it gives nothing away.
+const NEUTRAL_BLADE = '#a9c4e8'
+
+/** The language the address asks for, such as `de` for `/de/`. The main page has none. */
+const addressLocale = document.documentElement.dataset.locale as Locale | undefined
+const home = new URL(addressLocale ? '..' : '.', location.href)
+
+// Spell out the tab icon's address, or it is lost when pickLocale changes the page's address.
+const icon = document.querySelector<HTMLLinkElement>('link[rel="icon"]')
+if (icon) icon.href = icon.href
+
+const {
+  locale, direction: textDirection, messages, isReady, setLocale,
+} = useMessages({ storageKey: 'lightsaber-quiz-language', initialLocale: addressLocale })
+
+/** Switches language in place, so the answers stay, and shows that language's address. */
+async function pickLocale(wanted: Locale): Promise<boolean> {
+  const shown = await setLocale(wanted)
+  if (shown) history.replaceState(null, '', new URL(`${wanted}/`, home))
+  return shown
+}
+
+const language = computed(() => languageTag(locale.value))
+const ui = computed(() => messages.value.ui)
+watchEffect(() => {
+  if (!isReady.value) return
+  document.documentElement.lang = language.value
+  document.documentElement.dir = textDirection.value
+  document.title = ui.value.pageTitle
+  document.querySelector('meta[name="description"]')?.setAttribute('content', ui.value.pageDescription)
+})
+
+/** The text before and after the link to the code. */
+const sourceText = computed(() => ui.value.sourceCode.split('{link}'))
+
+/** The text on the result screen. */
+const resultText = computed(() => {
+  if (!result.value) return null
+  const { color, runnerUp, isClose } = result.value
+  const { colors: texts, wielders: names } = messages.value
+  const text = texts[color.id]
+  const wielders = color.wielders.map(({ id, continuity }) => {
+    const name = names[id]!
+    return continuity === 'legends' ? format(ui.value.legends, { name }) : name
+  })
+  return {
+    title: `${text.name}: ${text.title}`,
+    traits: isClose
+      ? format(ui.value.closeSecond, { traits: text.traits, touch: texts[runnerUp.id].touch })
+      : text.traits,
+    description: text.description,
+    details: [
+      [ui.value.strength, text.strength],
+      [ui.value.challenge, text.challenge],
+      [ui.value.lore, text.lore],
+      [ui.value.wielders, new Intl.ListFormat(language.value).format(wielders)],
+    ],
+  }
+})
+
+// A card that is still fading out belongs to an earlier question, so ignore it.
+function choose(questionId: string, optionId: string) {
+  if (currentQuestion.value?.id === questionId) answer(optionId)
+}
+
+// New questions slide in from the side you are heading toward.
+const direction = ref(1)
+let lastMove = 0
+function goNext() {
+  // The second click of a double-click would skip a question that already has an answer.
+  if (performance.now() - lastMove < 400) return
+  lastMove = performance.now()
+  direction.value = 1
+  next()
+}
+function goBack() {
+  direction.value = -1
+  back()
+}
+
+/** In right-to-left languages, forward is to the left. */
+const slideFrom = computed(() => (textDirection.value === 'rtl' ? -direction.value : direction.value))
+
+const formatPercent = computed(() => {
+  const formatter = new Intl.NumberFormat(language.value, { style: 'percent', numberingSystem: 'latn' })
+  return (percent: number) => formatter.format(percent / 100)
+})
+
+const rise = (delay = 0) => ({
+  initial: { opacity: 0, y: 24 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.5, delay },
+})
+
+// Move focus to the new heading so keyboard and screen reader users follow along.
+// QuestionCard does the same for each question.
+watch([status, () => currentQuestion.value?.id], async () => {
+  confirmingRestart.value = false
+  await nextTick()
+  window.scrollTo(0, 0)
+  heading.value?.focus({ preventScroll: true })
+})
+</script>
+
+<template>
+  <StarField />
+  <MotionConfig v-if="isReady" reduced-motion="user">
+    <main
+      v-if="status === 'idle'"
+      class="mx-auto flex w-full max-w-[880px] flex-col items-center px-5 pt-[clamp(56px,15vh,154px)] pb-16 text-center"
+    >
+      <motion.div v-bind="rise()">
+        <h1 ref="heading" tabindex="-1" class="text-[clamp(28px,5vw,40px)] text-balance outline-none">
+          {{ ui.introTitle }}
+        </h1>
+      </motion.div>
+      <div class="my-12 flex h-[35px] w-full max-w-[728px] items-center">
+        <SaberShowcase class="w-full [--size:12px]" />
+      </div>
+      <motion.div class="flex max-w-full flex-wrap justify-center gap-6" v-bind="rise(0.15)">
+        <LanguagePicker :label="ui.language" :locale="locale" :set-locale="pickLocale" />
+        <BaseButton variant="start" class="min-w-[200px]" @click="start">{{ ui.start }}</BaseButton>
+      </motion.div>
+      <motion.p class="mt-8 max-w-[589px]" v-bind="rise(0.3)">
+        {{ ui.disclaimer }}
+        <template v-if="SOURCE_URL">
+          {{ sourceText[0] }}<a :href="SOURCE_URL" class="text-accent underline hover:text-ink">GitHub</a>{{ sourceText[1] }}
+        </template>
+      </motion.p>
+    </main>
+
+    <main
+      v-else-if="currentQuestion"
+      class="mx-auto w-full max-w-[820px] px-5 pt-[clamp(24px,10vh,104px)] pb-16"
+    >
+      <LanguagePicker class="ms-auto" :label="ui.language" :locale="locale" :set-locale="pickLocale" />
+      <p class="mt-4 flex flex-wrap justify-between gap-x-4 gap-y-1 text-[clamp(17px,2.6vw,20px)] text-accent">
+        <span>{{ messages.chapters[currentQuestion.chapter] }}</span>
+        <span>{{ format(ui.progress, { current: progress.current, total: progress.total }) }}</span>
+      </p>
+      <div class="my-4 flex h-[35px] max-w-[728px] items-center">
+        <SaberBlade class="w-full [--size:12px]" :hex="NEUTRAL_BLADE" :length="progress.percent" />
+      </div>
+
+      <form @submit.prevent="goNext">
+        <AnimatePresence mode="wait">
+          <QuestionCard
+            :key="currentQuestion.id"
+            :question="currentQuestion"
+            :text="messages.questions[currentQuestion.id]!"
+            :selected="selectedOptionId"
+            :direction="slideFrom"
+            @choose="choose"
+          />
+        </AnimatePresence>
+        <div class="flex justify-between gap-3">
+          <BaseButton
+            type="button"
+            class="min-w-[125px] px-[clamp(19px,4vw,34px)] text-xl"
+            :disabled="!canGoBack"
+            @click="goBack"
+          >
+            {{ ui.back }}
+          </BaseButton>
+          <BaseButton
+            type="submit"
+            class="min-w-[125px] px-[clamp(19px,4vw,34px)] text-xl"
+            :disabled="!canGoNext"
+          >
+            {{ isLastQuestion ? ui.seeResult : ui.next }}
+          </BaseButton>
+        </div>
+      </form>
+
+      <p v-if="confirmingRestart" class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-xl text-soft">
+        {{ ui.restartWarning }}
+        <BaseButton variant="link" @click="reset">{{ ui.restartConfirm }}</BaseButton>
+        <BaseButton variant="link" @click="confirmingRestart = false">{{ ui.restartCancel }}</BaseButton>
+      </p>
+      <BaseButton v-else variant="link" class="mt-4" @click="confirmingRestart = true">
+        {{ ui.restart }}
+      </BaseButton>
+    </main>
+
+    <main
+      v-else-if="result && resultText"
+      class="mx-auto w-full max-w-[981px] px-5 pt-[clamp(24px,10vh,104px)] pb-16"
+    >
+      <LanguagePicker class="ms-auto" :label="ui.language" :locale="locale" :set-locale="pickLocale" />
+      <div class="mx-auto my-4 flex h-[78.5px] max-w-[764px] items-center">
+        <SaberBlade
+          class="w-full [--size:clamp(12px,2.4vw,18px)]"
+          :hex="result.color.hex"
+          :dark="result.color.id === 'black'"
+        />
+      </div>
+
+      <div class="grid gap-8 md:grid-cols-[605fr_304fr]">
+        <motion.article class="min-w-0 text-lg text-soft" v-bind="rise(0.3)">
+          <h1 ref="heading" tabindex="-1" class="text-[28px] text-accent outline-none">
+            {{ resultText.title }}
+          </h1>
+          <p class="my-3">{{ resultText.traits }}</p>
+          <p>{{ resultText.description }}</p>
+          <dl class="mt-3 grid gap-5">
+            <div v-for="[label, text] in resultText.details" :key="label">
+              <dt class="text-accent">{{ label }}</dt>
+              <dd class="mt-1.5 text-sm">{{ text }}</dd>
+            </div>
+          </dl>
+        </motion.article>
+
+        <motion.section class="min-w-0 text-lg" aria-labelledby="ranking" v-bind="rise(0.45)">
+          <h2 id="ranking" class="text-accent">{{ ui.ranking }}</h2>
+          <ol class="my-3 grid grid-cols-[minmax(82px,auto)_1fr_auto] gap-x-2.5 gap-y-2">
+            <li
+              v-for="(entry, index) in result.ranking"
+              :key="entry.color.id"
+              class="col-span-3 grid min-h-[38px] grid-cols-subgrid items-center"
+            >
+              <span class="text-soft">{{ messages.colors[entry.color.id].name }}</span>
+              <SaberBlade
+                class="[--size:8px]"
+                :hex="entry.color.hex"
+                :dark="entry.color.id === 'black'"
+                :length="entry.percent"
+                :delay="0.6 + index * 0.08"
+              />
+              <span class="min-w-[60px] text-end text-accent">{{ formatPercent(entry.percent) }}</span>
+            </li>
+          </ol>
+          <p class="mb-4 text-sm text-soft">{{ ui.rankingNote }}</p>
+          <BaseButton class="min-w-[125px] px-[14px] text-base" @click="start">{{ ui.again }}</BaseButton>
+        </motion.section>
+      </div>
+    </main>
+  </MotionConfig>
+</template>

@@ -1,0 +1,408 @@
+{
+  "ui": {
+    "pageTitle": "Valosapelitesti",
+    "pageDescription": "Vastaa 30 kysymykseen ja selvitä, mikä kahdeksasta valosapelin väristä sopii persoonallisuuteesi. Ilmainen ja epävirallinen testi Star Wars -faneille.",
+    "language": "Kieli",
+    "introTitle": "Minkä värinen valosapelisi on?",
+    "disclaimer": "Värit ovat saaneet inspiraationsa Star Warsin maailmasta. Testi yrittää parhaansa mukaan löytää sinulle sopivan värin, mutta muista, että tulos on vain arvio.",
+    "sourceCode": "Koodi löytyy täältä: {link}.",
+    "start": "Aloita testi",
+    "progress": "Kysymys {current}/{total}",
+    "back": "Takaisin",
+    "next": "Seuraava",
+    "seeResult": "Katso valosapelisi",
+    "restart": "Aloita alusta",
+    "restartWarning": "Tämä poistaa vastauksesi.",
+    "restartConfirm": "Poista ja aloita alusta",
+    "restartCancel": "Jatka testiä",
+    "closeSecond": "{traits}, {touch}",
+    "strength": "Vahvuutesi",
+    "challenge": "Haasteesi",
+    "lore": "Taustatarina",
+    "wielders": "Kantajat",
+    "legends": "{name} (Legends)",
+    "ranking": "Näin hyvin sovit kuhunkin väriin",
+    "rankingNote": "Jokainen väri pisteytetään erikseen, joten luvuista ei tule yhteensä 100 %.",
+    "again": "Tee testi uudelleen"
+  },
+  "chapters": {
+    "gathering": "Kristallin etsintä",
+    "temple": "Jeditemppeli",
+    "cloneWars": "Kloonisodat",
+    "fall": "Jediritarikunnan tuho",
+    "rebellion": "Kapina",
+    "destiny": "Kohtalosi"
+  },
+  "colors": {
+    "blue": {
+      "name": "Sininen",
+      "title": "Suojelija",
+      "traits": "rohkea, uskollinen, periaatteellinen",
+      "touch": "ripaus sinistä",
+      "description": "Astut esiin, kun muut perääntyvät. Jedisuojelijoiden tavoin näet teräsi muiden kilpenä, ja pidät sanasi silloinkin, kun se käy kalliiksi.",
+      "strength": "Pysyt vakaana silloin, kun sillä on eniten väliä.",
+      "challenge": "Kannat taakkoja, jotka eivät koskaan olleet vain sinun.",
+      "lore": "Sininen on yksi jedien yleisimmistä terän väreistä. Legendsissä se on jedisuojelijoiden väri. He omistautuivat taistelulle ja muiden puolustamiselle."
+    },
+    "green": {
+      "name": "Vihreä",
+      "title": "Konsuli",
+      "traits": "kärsivällinen, viisas, empaattinen",
+      "touch": "ripaus vihreää",
+      "description": "Yrität ymmärtää ennen kuin yrität voittaa. Jedikonsulien tavoin luotat Voimaan enemmän kuin terään, ja usein pelkkä läsnäolosi rauhoittaa huoneen.",
+      "strength": "Näet ihmisen ongelman takana.",
+      "challenge": "Saatat odottaa selkeyttä niin kauan, että hetki menee ohi.",
+      "lore": "Vihreä on sinisen ohella väri, joka jedeillä nähdään useimmin. Legendsissä se on jedikonsulien väri. He suosivat diplomatiaa ja Voiman tutkimista."
+    },
+    "purple": {
+      "name": "Violetti",
+      "title": "Rajankävijä",
+      "traits": "monitahoinen, intensiivinen, itsenäinen",
+      "touch": "ripaus violettia",
+      "description": "Olet kotonasi lähellä valon ja pimeyden rajaa. Tunnet omat varjosi ja käytät niitä hyödyksesi, noudatat omaa koodiasi ja sanot ääneen sen, mitä muut vain ajattelevat.",
+      "strength": "Pystyt hyväksymään kaksi totuutta yhtä aikaa.",
+      "challenge": "Pidät ihmiset etäällä ja ihmettelet sitten, miksi he tuntuvat kaukaisilta.",
+      "lore": "Violetti on harvinainen. Sen tunnetuin kantaja Mace Windu käytti Vaapadia, taistelumuotoa, joka muuttaa sisäisen pimeyden valon aseeksi. Fanit tulkitsevat värin usein kahden puolen tasapainoksi."
+    },
+    "yellow": {
+      "name": "Keltainen",
+      "title": "Vartija",
+      "traits": "kekseliäs, utelias, tarkka",
+      "touch": "ripaus keltaista",
+      "description": "Haluat tietää, miten asiat oikeasti toimivat. Jedivartijoiden tavoin yhdistät Voiman käytännön taitoihin, ja ratkaiset valmistautumalla sen, minkä muut yrittävät ratkaista väkisin.",
+      "strength": "Sinulla on lähes aina suunnitelma, ja toinen varalla.",
+      "challenge": "Luotat todisteisiin helpommin kuin sydämeesi.",
+      "lore": "Jeditemppelin naamioiduilla vahdeilla oli keltaiset terät, ja Rey rakensi sellaisen itse. Legendsissä se on jedivartijoiden väri. He yhdistivät Voiman esimerkiksi tekniikan ja huomaamattoman liikkumisen taitoihin."
+    },
+    "orange": {
+      "name": "Oranssi",
+      "title": "Tienetsijä",
+      "traits": "lämmin, spontaani, optimistinen",
+      "touch": "ripaus oranssia",
+      "description": "Seuraat Voimaa minne se sitten johtaakin, ja keräät matkan varrella ystäviä. Tienetsijöiden tavoin luotat omaan polkuusi enemmän kuin tehtävänantoon, ja naurat huonoille todennäköisyyksille.",
+      "strength": "Teet raskaista päivistä kevyempiä kaikille ympärilläsi.",
+      "challenge": "Joskus hyppäät ennen kuin olet katsonut, missä maa on.",
+      "lore": "Oranssi on hyvin harvinainen, eikä sillä ole kaanonissa vakiintunutta merkitystä. Tämä testi yhdistää sen tienetsijöihin (Wayseekers), jedeihin, jotka kulkevat omia teitään Voiman ohjaamina sen sijaan, että ottaisivat käskyjä neuvostolta."
+    },
+    "red": {
+      "name": "Punainen",
+      "title": "Sith",
+      "traits": "intohimoinen, määrätietoinen, peloton",
+      "touch": "ripaus punaista",
+      "description": "Tunnet kaiken täysillä ja muutat sen voimaksi. Tiedät mitä haluat, sanot sen suoraan, ja esteet yleensä katuvat osuneensa tiellesi. Intohimo antaa sinulle voimaa.",
+      "strength": "Tahtosi liikuttaa asioita, joita kukaan muu ei saisi liikkeelle.",
+      "challenge": "Voit voittaa taistelun ja menettää ne, joiden puolesta taistelit.",
+      "lore": "Kyberkristallit eivät ole luonnostaan punaisia. Pimeän puolen käyttäjä vuodattaa kristalliin raivoa, pelkoa ja vihaa, kunnes se ”vuotaa verta” ja muuttuu punaiseksi."
+    },
+    "white": {
+      "name": "Valkoinen",
+      "title": "Parantaja",
+      "traits": "tyyni, anteeksiantava, maltillinen",
+      "touch": "ripaus valkoista",
+      "description": "Olet kokenut kaikenlaista, ja valitsit lempeyden. Ahsokan tavoin kuuntelet omaatuntoasi ennen yhtäkään käskyä, ja korjaat sen, minkä muut jättävät rikki.",
+      "strength": "Osaat päästää irti luovuttamatta.",
+      "challenge": "Vetäydyt silloin, kun voisit pyytää apua.",
+      "lore": "Lähdettyään jediritarikunnasta Ahsoka Tano voitti inkvisiittorin ja puhdisti tämän punaisen valosapelin kristallit. Parannuttuaan ne muuttuivat valkoisiksi."
+    },
+    "black": {
+      "name": "Musta",
+      "title": "Mand'alor",
+      "traits": "strateginen, arvovaltainen, kunnianhimoinen",
+      "touch": "ripaus mustaa",
+      "description": "Teräsi on Darksaber, ja sinut on luotu johtamaan. Ajattelet monta siirtoa eteenpäin, kannat vastuun lopputuloksesta ja rakennat asioita, joiden on määrä kestää.",
+      "strength": "Muut kääntyvät puoleesi, kun kukaan ei tiedä, mitä tehdä.",
+      "challenge": "Sinun on vaikea jakaa valtaa edes niiden kanssa, jotka ovat sen ansainneet.",
+      "lore": "Darksabereita on vain yksi. Sen valmisti Tarre Vizsla, ensimmäinen mandalorilainen jedi. Siitä tuli Mandaloren hallitsemisoikeuden symboli, ja perinteen mukaan se voitetaan taistelussa."
+    }
+  },
+  "wielders": {
+    "obiWanKenobi": "Obi-Wan Kenobi",
+    "anakinSkywalker": "Anakin Skywalker",
+    "yoda": "Yoda",
+    "quiGonJinn": "Qui-Gon Jinn",
+    "lukeSkywalker": "Luke Skywalker",
+    "maceWindu": "Mace Windu",
+    "jediTempleGuards": "Jeditemppelin vahdit",
+    "rey": "Rey",
+    "yaddle": "Yaddle",
+    "ploKoon": "Plo Koon",
+    "darthVader": "Darth Vader",
+    "darthMaul": "Darth Maul",
+    "ahsokaTano": "Ahsoka Tano",
+    "tarreVizsla": "Tarre Vizsla",
+    "boKatanKryze": "Bo-Katan Kryze",
+    "dinDjarin": "Din Djarin"
+  },
+  "questions": {
+    "q01": {
+      "text": "Astut Ilumin kristalliluolaan etsimään kyberkristalliasi. Miten etsit?",
+      "options": {
+        "a": "Etenen tasaista tahtia ja katson matkalla muiden oppilaiden perään.",
+        "b": "Pysähdyn, hengitän ja annan kristallin kutsua minua.",
+        "c": "Valitsen pimeän tunnelin, jota kaikki muut karttoivat.",
+        "d": "Juoksen kutsua kohti ennen kuin se ehtii hiipua."
+      }
+    },
+    "q02": {
+      "text": "Luolan suuaukko on jäätymässä umpeen, ja yksi oppilas on vielä sisällä. Mitä teet?",
+      "options": {
+        "a": "Lähetän kaikki muut pois ja hoidan asian yksin.",
+        "b": "Etsin jotain, millä kiilata jää auki, jotta saamme lisää aikaa.",
+        "c": "Syöksyn takaisin sisään hetkeäkään epäröimättä.",
+        "d": "Huudan rauhallisesti ja opastan oppilaan takaisin äänelläni."
+      }
+    },
+    "q03": {
+      "text": "Luola näyttää sinulle näyn suurimmasta pelostasi. Mitä näet?",
+      "options": {
+        "a": "Jonkun, joka noudatti neuvoani ja tuhoutui sen takia.",
+        "b": "Itseni pakotettuna joksikin, mitä en ole.",
+        "c": "Itseni saapumassa liian myöhään pelastamaan ystäviäni.",
+        "d": "Itseni voimattomana."
+      }
+    },
+    "q04": {
+      "text": "Huyang, vanha droidi, joka opettaa valosapelien rakentamista, avaa osalaatikkonsa. Mitä rakennat?",
+      "options": {
+        "a": "Yksinkertaisen, kevyen kahvan, jossa ei ole mitään turhaa.",
+        "b": "Vaikuttavan kahvan, joka vaatii kunnioitusta.",
+        "c": "Tarkan kahvan, jota hienosäädän, kunnes jokainen osa sopii paikalleen.",
+        "d": "Kahvan, johon olen vaihtanut yhden pienen osan jokaiselta ystävältäni."
+      }
+    },
+    "q05": {
+      "text": "Kristallisi hyrisee kädessäsi. Mitä se tuntuu sanovan?",
+      "options": {
+        "a": "”Kasva, ja auta muita kasvamaan.”",
+        "b": "”Pidä pintasi siellä, missä muut eivät pysty.”",
+        "c": "”Muut seuraavat sinua.”",
+        "d": "”Älä koskaan pidättele.”"
+      }
+    },
+    "q06": {
+      "text": "Mistä Coruscantin jeditemppelin osasta tulee suosikkisi?",
+      "options": {
+        "a": "Hiljaisesta tornista korkealla liikenteen yläpuolella.",
+        "b": "Ruokasalista, joka on täynnä hälinää ja ystäviä.",
+        "c": "Alimmista kerroksista, joissa vanhoja salaisuuksia säilytetään.",
+        "d": "Arkistoista, myös niistä osista, joihin tarvitsen luvan."
+      }
+    },
+    "q07": {
+      "text": "Minkä valosapelimuodon haluat hallita?",
+      "options": {
+        "a": "Atarun. Akrobaattinen, yllättävä ja aina liikkeessä.",
+        "b": "Soresun. Niin tiivis puolustus, ettei mikään pääse läpi.",
+        "c": "Vaapadin. Se kanavoi omaa pimeyttäsi antautumatta sille.",
+        "d": "Nimanin. Rauhallinen ja tasapainoinen, ja jättää tilaa Voimalle."
+      }
+    },
+    "q08": {
+      "text": "Johdat oppilasryhmää harjoitustaistelussa. Miten toimit?",
+      "options": {
+        "a": "Minulle on tärkeämpää, ettei kukaan loukkaannu, kuin kuka voittaa.",
+        "b": "Hyökkään heti, ennen kuin toinen puoli on valmis.",
+        "c": "Annan jokaiselle paikan ja yhden selkeän käskyn.",
+        "d": "Muutan koko harjoitussalin ansaksi."
+      }
+    },
+    "q09": {
+      "text": "Jedikoodi sanoo: ”Ei ole tunnetta, on rauha.” Mitä ajattelet siitä?",
+      "options": {
+        "a": "Rauha on jotain, mikä minun on löydettävä itse. En voi vain lausua sitä ulkomuistista.",
+        "b": "Rauha on valhe. Intohimo tekee minusta vahvan.",
+        "c": "Rauha syntyy tunteiden ymmärtämisestä, ei niiden hautaamisesta.",
+        "d": "Voin tuntea kaiken ja silti täyttää velvollisuuteni muita kohtaan."
+      }
+    },
+    "q10": {
+      "text": "Jedineuvosto kieltää tehtävän, johon uskot. Mitä teet?",
+      "options": {
+        "a": "Seuraan Voiman tahtoa silloinkin, kun neuvosto on eri mieltä.",
+        "b": "Lähden silti, jos ystäväni ovat vaarassa.",
+        "c": "Kysyn perusteluja ja tutkin sitten asiaa itse kaikessa hiljaisuudessa.",
+        "d": "Etenen urallani, kunnes sellaiset päätökset kuuluvat minulle."
+      }
+    },
+    "q11": {
+      "text": "Mitä kloonisotilaasi sanovat sinusta?",
+      "options": {
+        "a": "”Kenraali menee ensimmäisenä sisään ja tulee viimeisenä ulos.”",
+        "b": "”Kenraali tietää nimemme ja kuuntelee.”",
+        "c": "”Kukaan ei koskaan tiedä, mitä kenraali ajattelee.”",
+        "d": "”Kenraalin suunnitelma on aina rynnätä päin.”"
+      }
+    },
+    "q12": {
+      "text": "Separatistien droidiarmeija piirittää kylän. Mikä on suunnitelmasi?",
+      "options": {
+        "a": "Menen yksin kohtaamaan heidän komentajansa ja lopetan kaiken siihen.",
+        "b": "Sabotoin signaalia, joka ohjaa droideja.",
+        "c": "Varastan yhden heidän panssarivaunuistaan ja improvisoin.",
+        "d": "Johdan kyläläiset ulos vanhoja tunneleita pitkin ilman taistelua."
+      }
+    },
+    "q13": {
+      "text": "Padawanisi rikkoo käskyä, ja se pelastaa ihmishenkiä. Mitä sanot?",
+      "options": {
+        "a": "”Kerro, mistä tiesit.”",
+        "b": "”Luota siihen vaistoon silloinkin, kun olen eri mieltä.”",
+        "c": "”Olen ylpeä sinusta. Ota ensi kerralla minut mukaan.”",
+        "d": "”Hyvä. Voitto ratkaisee.”"
+      }
+    },
+    "q14": {
+      "text": "Sinulla on yksi vapaailta Coruscantilla. Mistä löydämme sinut?",
+      "options": {
+        "a": "Jostain, missä kukaan ei tiedä minun olevan jedi.",
+        "b": "Senaatista tapaamasta niitä, joilla on todellista valtaa.",
+        "c": "Hangaarista virittämästä hävittäjääni astromekaanikkodroidini kanssa.",
+        "d": "79's-baarista juhlimasta kloonien kanssa."
+      }
+    },
+    "q15": {
+      "text": "Vangitset separatistijohtajan. Miten saat vangin puhumaan?",
+      "options": {
+        "a": "Jaan aterian vangin kanssa ja kyselen kotiseudusta.",
+        "b": "Lupaan oikeudenmukaisen oikeudenkäynnin, ja tarkoitan sitä.",
+        "c": "Tarjoan sopimusta, joka palvelee pitkän aikavälin suunnitelmaani.",
+        "d": "Annan vihani näkyä."
+      }
+    },
+    "q16": {
+      "text": "Käsky 66 on tuhonnut jediritarikunnan. Minne piiloudut?",
+      "options": {
+        "a": "Syrjäiselle kuulle, jossa autan kaikessa hiljaisuudessa sen asukkaita.",
+        "b": "Salakuljettajan alukselle, jonka miehistöstä tulee perheeni.",
+        "c": "Alamaailmaan, aivan palkkionmetsästäjien nenän eteen.",
+        "d": "Muinaisiin raunioihin, joissa pelastan sen, mitä jedien tiedosta on jäljellä."
+      }
+    },
+    "q17": {
+      "text": "Mistä pidät kiinni entisestä elämästäsi jedinä?",
+      "options": {
+        "a": "Tarinoista ja taidostani selvitä pulasta.",
+        "b": "Valastani. Se pätee yhä, vaikka ritarikuntaa ei enää ole.",
+        "c": "Valosapelistani, piilossa mutta aina käden ulottuvilla.",
+        "d": "Päivittäisestä meditaatiosta. Voima on yhä kanssani."
+      }
+    },
+    "q18": {
+      "text": "Löydät sithien holokronin. Mitä teet sille?",
+      "options": {
+        "a": "Jätän sen kiinni ja autan parantamaan paikan, jonka se on myrkyttänyt.",
+        "b": "Avaan sen. Valta on valtaa.",
+        "c": "Lukitsen sen talteen ja vartioin sitä itse, jottei kukaan muu voi käyttää sitä.",
+        "d": "Tutkin sitä hyvin varovasti. Haluan tietää, miten se toimii."
+      }
+    },
+    "q19": {
+      "text": "Inkvisiittori jäljittää sinut. Mitä teet?",
+      "options": {
+        "a": "Riisun inkvisiittorin aseista ja parannan sitten terän kristallit.",
+        "b": "Taistelen loppuun asti. Inkvisiittori valitsi väärän kohteen.",
+        "c": "Puhun sille jedille, joka inkvisiittori joskus oli.",
+        "d": "Houkuttelen inkvisiittorin pois niiden luota, jotka antoivat minulle suojan."
+      }
+    },
+    "q20": {
+      "text": "Vanha mestarisi on kääntynyt pimeälle puolelle. Miten kohtaat hänet?",
+      "options": {
+        "a": "Myönnän ymmärtäväni, miksi hän lankesi ja miksi minä en.",
+        "b": "Muistutan häntä hyvistä päivistä. En suostu luopumaan toivosta hänen suhteensa.",
+        "c": "Selvitän, mikä sai hänet kääntymään, ennen kuin toimin.",
+        "d": "Voitan hänet. Oppilaan on ylitettävä mestarinsa."
+      }
+    },
+    "q21": {
+      "text": "Liityt Kapinaliittoon. Minkä tehtävän otat?",
+      "options": {
+        "a": "Suojelen saattueita, jotka kuljettavat pakolaisia.",
+        "b": "Neuvon johtajia ja pidän toivoa yllä.",
+        "c": "Toimin vakoojana, joka tunnetaan vain peitenimellä.",
+        "d": "Lennän jokaisessa hyökkäyksessä ensimmäistä hävittäjää."
+      }
+    },
+    "q22": {
+      "text": "Hyperajosi pettää, kun tähtituhoaja lähestyy. Mitä teet?",
+      "options": {
+        "a": "Otan yhteyden tähtituhoajaan ja hämään sen kapteenia.",
+        "b": "Ohjaan virran uudelleen ja korjaan vian. Tunnen tämän aluksen.",
+        "c": "Lennän suoraan lähimpään asteroidikenttään.",
+        "d": "Rauhoitan miehistön ja luotan Voimaan."
+      }
+    },
+    "q23": {
+      "text": "Iskusotilaiden partio vaatii sinua luovuttamaan pelokkaan lapsen. Miten reagoit?",
+      "options": {
+        "a": "Käytän lempeää mielentemppua, ja partio jatkaa matkaansa.",
+        "b": "Teeskentelen suostuvani ja katoan sitten lapsen kanssa.",
+        "c": "Astun lapsen eteen ja sytytän valosapelini.",
+        "d": "Varmistan, ettei tämä partio enää koskaan uhkaa ketään."
+      }
+    },
+    "q24": {
+      "text": "Tehtävä epäonnistui, ja Imperiumi voitti. Miten vietät yön?",
+      "options": {
+        "a": "Yksin tähtien alla antaen surun kulkea lävitseni.",
+        "b": "Suunnitellen iskua, jolla he saavat maksaa.",
+        "c": "Käyden tehtävää läpi, kunnes löydän virheen.",
+        "d": "Nuotiolla kaikkien kanssa kertoen tarinoita menettämistämme ystävistä."
+      }
+    },
+    "q25": {
+      "text": "Imperiumi hyökkää Hothin Echo-tukikohtaan. Mitä palaat hakemaan?",
+      "options": {
+        "a": "Tauntaunit, jotka kaikki muut unohtivat.",
+        "b": "Kaikki, jotka ovat vielä sisällä, oli se miten vaarallista tahansa.",
+        "c": "Taistelusuunnitelmat. Ilman niitä häviämme sodan.",
+        "d": "En mitään. Jään kohtaamaan hyökkäyksen johtajan."
+      }
+    },
+    "q26": {
+      "text": "Sota on ohi. Minne asetut?",
+      "options": {
+        "a": "Lumisten vuorten temppeliin, joka on avoin kaikille parannusta tarvitseville.",
+        "b": "Endorin puunlatvakylään, jossa juhlat eivät koskaan aivan lopu.",
+        "c": "Nar Shaddaalle, jossa kaupungin valot eivät koskaan sammu.",
+        "d": "Verstaaseen, joka on täynnä droideja, tähtikarttoja ja keskeneräisiä projekteja."
+      }
+    },
+    "q27": {
+      "text": "Voima näyttää sinulle synkän näyn tulevaisuudesta. Mitä teet?",
+      "options": {
+        "a": "Lähden etsimään paikkaa, jonka se näytti minulle.",
+        "b": "Valmistaudun puolustamaan niitä, jotka näin siinä.",
+        "c": "Katson syvemmälle, myös siihen, mikä pelottaa minua.",
+        "d": "Annan sen olla. Tulevaisuus on aina liikkeessä."
+      }
+    },
+    "q28": {
+      "text": "Sith-lordi tarjoutuu opettamaan sinua. Mikä houkuttelee sinua eniten?",
+      "options": {
+        "a": "Ei juuri mikään. Olen nähnyt, mitä pimeä puoli maksaa.",
+        "b": "Vapaus tuntea kaikki pyytelemättä anteeksi.",
+        "c": "Valta lopettaa kaaos ja tuoda järjestys.",
+        "d": "Salaisuudet, joita yksikään jedi ei koskaan kertoisi."
+      }
+    },
+    "q29": {
+      "text": "Holokroni kertoo sinusta tuleville jedeille. Mitä sen pitäisi sanoa?",
+      "options": {
+        "a": "”Hän jätti annetun polun ja löysi paremman.”",
+        "b": "”Kukaan ei koskaan voittanut häntä.”",
+        "c": "”Hänen opetuksensa ohjaavat meitä yhä.”",
+        "d": "”Hän astui esiin, kun sillä oli merkitystä.”"
+      }
+    },
+    "q30": {
+      "text": "Rauha on tullut, ja sytytät valosapelisi vielä kerran. Mitä tunnet?",
+      "options": {
+        "a": "Valon ja pimeyden minussa, vihdoin tasapainossa.",
+        "b": "Iloa, kuin olisin juuri tavannut vanhan ystävän.",
+        "c": "Hiljaista varmuutta. Työ on kannattanut.",
+        "d": "Kohtalon. Tämä oli aina tuleva minun omakseni."
+      }
+    }
+  }
+}

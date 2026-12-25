@@ -1,0 +1,408 @@
+{
+  "ui": {
+    "pageTitle": "Lightsaber color quiz",
+    "pageDescription": "Answer 30 questions and find out which of 8 lightsaber colors fits your personality. A free, unofficial Star Wars fan quiz.",
+    "language": "Language",
+    "introTitle": "What will your lightsaber color be?",
+    "disclaimer": "Colors are inspired by lore. The test does its best to match you to one, but remember that it's an estimate.",
+    "sourceCode": "The code can be found on {link}.",
+    "start": "Take the test",
+    "progress": "Question {current} of {total}",
+    "back": "Back",
+    "next": "Next",
+    "seeResult": "See your lightsaber",
+    "restart": "Start over",
+    "restartWarning": "This clears your answers.",
+    "restartConfirm": "Clear and start over",
+    "restartCancel": "Keep going",
+    "closeSecond": "{traits}, {touch}",
+    "strength": "Your strength",
+    "challenge": "Your challenge",
+    "lore": "The lore",
+    "wielders": "Wielded by",
+    "legends": "{name} (Legends)",
+    "ranking": "How you matched each color",
+    "rankingNote": "Each color is scored on its own, so these don't add up to 100%.",
+    "again": "Take again"
+  },
+  "chapters": {
+    "gathering": "The Gathering",
+    "temple": "The Jedi Temple",
+    "cloneWars": "The Clone Wars",
+    "fall": "The Fall of the Order",
+    "rebellion": "The Rebellion",
+    "destiny": "Your Destiny"
+  },
+  "colors": {
+    "blue": {
+      "name": "Blue",
+      "title": "The Guardian",
+      "traits": "brave, loyal, principled",
+      "touch": "with a touch of blue",
+      "description": "You step forward when others step back. Like the Jedi Guardians, you see your blade as a shield for other people, and you keep your word even when it costs you.",
+      "strength": "You stay steady when it matters most.",
+      "challenge": "You carry burdens that were never only yours.",
+      "lore": "Blue is one of the most common Jedi blade colors. In Legends it is the color of the Jedi Guardians, who devoted themselves to combat and the defense of others."
+    },
+    "green": {
+      "name": "Green",
+      "title": "The Consular",
+      "traits": "patient, wise, empathetic",
+      "touch": "with a touch of green",
+      "description": "You look for understanding before you look for a win. Like the Jedi Consulars, you trust the Force more than the blade, and you often calm a room just by being in it.",
+      "strength": "You see the person behind the problem.",
+      "challenge": "You can wait so long for clarity that the moment passes.",
+      "lore": "Green is, with blue, the color most often seen among the Jedi. In Legends it is the color of the Jedi Consulars, who favored diplomacy and the study of the Force."
+    },
+    "purple": {
+      "name": "Purple",
+      "title": "The Line Walker",
+      "traits": "complex, intense, independent",
+      "touch": "with a touch of purple",
+      "description": "You are at home close to the line between light and dark. You know your own shadows and put them to work, you follow your own code, and you say what others only think.",
+      "strength": "You can hold two truths at the same time.",
+      "challenge": "You keep people at a distance and then wonder why they feel far away.",
+      "lore": "Purple is rare. Its most famous wielder, Mace Windu, fought with Vaapad, a form that channels inner darkness into a weapon of the light. Fans often read the color as a balance of the two sides."
+    },
+    "yellow": {
+      "name": "Yellow",
+      "title": "The Sentinel",
+      "traits": "resourceful, curious, precise",
+      "touch": "with a touch of yellow",
+      "description": "You want to know how things really work. Like the Jedi Sentinels, you mix the Force with practical skill, and you solve with preparation what others try to solve with force.",
+      "strength": "You nearly always have a plan, and a spare one.",
+      "challenge": "You trust the evidence more easily than you trust your heart.",
+      "lore": "The masked Jedi Temple Guards carried yellow blades, and Rey built one of her own. In Legends it is the color of the Jedi Sentinels, who paired the Force with skills like technology and stealth."
+    },
+    "orange": {
+      "name": "Orange",
+      "title": "The Wayseeker",
+      "traits": "warm, spontaneous, optimistic",
+      "touch": "with a touch of orange",
+      "description": "You follow the Force wherever it leads, and you collect friends along the way. Like the Wayseekers, you trust your own path more than a mission briefing, and you laugh at bad odds.",
+      "strength": "You make hard days lighter for everyone around you.",
+      "challenge": "You sometimes leap before you have looked for the ground.",
+      "lore": "Orange is very rare and has no fixed meaning in canon. This quiz links it to the Wayseekers, Jedi who travel on their own as the Force guides them, instead of taking orders from the Council."
+    },
+    "red": {
+      "name": "Red",
+      "title": "The Sith",
+      "traits": "passionate, driven, fearless",
+      "touch": "with a touch of red",
+      "description": "You feel everything at full volume and you turn it into power. You know what you want, you say so, and obstacles tend to regret meeting you. Through passion, you gain strength.",
+      "strength": "Your will moves things that nobody else could move.",
+      "challenge": "You can win the fight and lose the people you fought for.",
+      "lore": "Kyber crystals are not red by nature. A dark side user pours rage, fear and hate into a crystal until it \"bleeds\" and turns red."
+    },
+    "white": {
+      "name": "White",
+      "title": "The Healer",
+      "traits": "serene, forgiving, self-possessed",
+      "touch": "with a touch of white",
+      "description": "You have been through things, and you chose to become gentler. Like Ahsoka, you answer to your own conscience before any order, and you mend what others leave broken.",
+      "strength": "You can let go without giving up.",
+      "challenge": "You withdraw when you could ask for help.",
+      "lore": "After leaving the Jedi Order, Ahsoka Tano defeated an Inquisitor and purified the crystals from his red lightsaber. Healed, they turned white."
+    },
+    "black": {
+      "name": "Black",
+      "title": "The Mand'alor",
+      "traits": "strategic, commanding, ambitious",
+      "touch": "with a touch of black",
+      "description": "Your blade is the Darksaber, and you were made to lead. You think several moves ahead, you take responsibility for the outcome, and you build things meant to last.",
+      "strength": "People look to you when nobody knows what to do.",
+      "challenge": "You find it hard to share control, even with those who earned it.",
+      "lore": "The one-of-a-kind Darksaber was made by Tarre Vizsla, the first Mandalorian Jedi. It became a symbol of the right to rule Mandalore, and by tradition it is won in combat."
+    }
+  },
+  "wielders": {
+    "obiWanKenobi": "Obi-Wan Kenobi",
+    "anakinSkywalker": "Anakin Skywalker",
+    "yoda": "Yoda",
+    "quiGonJinn": "Qui-Gon Jinn",
+    "lukeSkywalker": "Luke Skywalker",
+    "maceWindu": "Mace Windu",
+    "jediTempleGuards": "Jedi Temple Guards",
+    "rey": "Rey",
+    "yaddle": "Yaddle",
+    "ploKoon": "Plo Koon",
+    "darthVader": "Darth Vader",
+    "darthMaul": "Darth Maul",
+    "ahsokaTano": "Ahsoka Tano",
+    "tarreVizsla": "Tarre Vizsla",
+    "boKatanKryze": "Bo-Katan Kryze",
+    "dinDjarin": "Din Djarin"
+  },
+  "questions": {
+    "q01": {
+      "text": "You enter the Crystal Cave on Ilum to find your kyber crystal. How do you search?",
+      "options": {
+        "a": "I keep a steady pace and check on the other younglings along the way.",
+        "b": "I stop walking, breathe, and let the crystal call to me.",
+        "c": "I take the dark tunnel that everyone else avoided.",
+        "d": "I run toward the pull before it can fade."
+      }
+    },
+    "q02": {
+      "text": "The cave entrance is freezing shut and another youngling is still inside. What do you do?",
+      "options": {
+        "a": "Send everyone else away and deal with it alone.",
+        "b": "Find something to wedge the ice open and buy them time.",
+        "c": "Dive back in without a second thought.",
+        "d": "Call out calmly and guide them back with my voice."
+      }
+    },
+    "q03": {
+      "text": "The cave shows you a vision of your greatest fear. What do you see?",
+      "options": {
+        "a": "Someone who followed my advice and was ruined by it.",
+        "b": "Myself, forced to become someone I am not.",
+        "c": "Myself, arriving too late to save my friends.",
+        "d": "Myself, powerless."
+      }
+    },
+    "q04": {
+      "text": "Huyang, the old droid who teaches lightsaber building, opens his drawers of parts. What do you make?",
+      "options": {
+        "a": "A plain, light hilt with nothing it does not need.",
+        "b": "An imposing hilt that demands respect.",
+        "c": "A precise hilt, tuned until every piece fits.",
+        "d": "A hilt with one small part traded from each of my friends."
+      }
+    },
+    "q05": {
+      "text": "Your crystal hums in your hand. What does it seem to say?",
+      "options": {
+        "a": "\"Grow, and help others grow.\"",
+        "b": "\"Stand where others cannot.\"",
+        "c": "\"Others will follow you.\"",
+        "d": "\"Never hold back.\""
+      }
+    },
+    "q06": {
+      "text": "Which part of the Jedi Temple on Coruscant becomes your favorite?",
+      "options": {
+        "a": "A quiet spire, high above the traffic.",
+        "b": "The dining hall, full of noise and friends.",
+        "c": "The lowest levels, where the old secrets are kept.",
+        "d": "The Archives, including the parts I need permission to enter."
+      }
+    },
+    "q07": {
+      "text": "Which lightsaber form do you want to master?",
+      "options": {
+        "a": "Ataru. Acrobatic, surprising and always in motion.",
+        "b": "Soresu. A defense so tight that nothing gets through.",
+        "c": "Vaapad. It channels your own darkness without giving in to it.",
+        "d": "Niman. Calm and balanced, with room for the Force."
+      }
+    },
+    "q08": {
+      "text": "You lead a group of younglings in a mock battle. How do you play it?",
+      "options": {
+        "a": "I care more that nobody gets hurt than who wins.",
+        "b": "I attack at once, before the other side is ready.",
+        "c": "I give everyone a position and one clear order.",
+        "d": "I turn the training room itself into a trap."
+      }
+    },
+    "q09": {
+      "text": "The Jedi Code says: \"There is no emotion, there is peace.\" What do you think?",
+      "options": {
+        "a": "Peace is something I have to find for myself. I cannot just recite it.",
+        "b": "Peace is a lie. Passion is what makes me strong.",
+        "c": "Peace comes from understanding emotions. It does not come from burying them.",
+        "d": "I can feel everything and still do my duty for others."
+      }
+    },
+    "q10": {
+      "text": "The Jedi Council forbids a mission you believe in. What do you do?",
+      "options": {
+        "a": "I follow the will of the Force, even when the Council disagrees.",
+        "b": "I go anyway if my friends are in danger.",
+        "c": "I ask for their reasons, then quietly look into it myself.",
+        "d": "I work my way up until those decisions are mine to make."
+      }
+    },
+    "q11": {
+      "text": "What do your clone troopers say about you?",
+      "options": {
+        "a": "\"The general is first in and last out.\"",
+        "b": "\"The general knows our names, and listens.\"",
+        "c": "\"Nobody ever knows what the general is thinking.\"",
+        "d": "\"The general's plan is always to charge.\""
+      }
+    },
+    "q12": {
+      "text": "A Separatist droid army surrounds a village. What is your plan?",
+      "options": {
+        "a": "Go alone to face their commander and end it there.",
+        "b": "Sabotage the signal that controls the droids.",
+        "c": "Steal one of their tanks and improvise.",
+        "d": "Lead the villagers out through the old tunnels, without a fight."
+      }
+    },
+    "q13": {
+      "text": "Your Padawan disobeys an order, and it saves lives. What do you tell them?",
+      "options": {
+        "a": "\"Tell me how you knew.\"",
+        "b": "\"Trust that instinct, even when I disagree with it.\"",
+        "c": "\"I am proud of you. Next time, take me with you.\"",
+        "d": "\"Good. Winning is what counts.\""
+      }
+    },
+    "q14": {
+      "text": "You have one free night on Coruscant. Where can we find you?",
+      "options": {
+        "a": "Somewhere nobody knows that I am a Jedi.",
+        "b": "At the Senate, meeting the people with real power.",
+        "c": "In the hangar, tuning my starfighter with my astromech.",
+        "d": "At 79's, celebrating with the clones."
+      }
+    },
+    "q15": {
+      "text": "You capture a Separatist leader. How do you get them to talk?",
+      "options": {
+        "a": "I share a meal with them and ask about their home.",
+        "b": "I promise them a fair trial, and I mean it.",
+        "c": "I offer a deal that serves my long-term plan.",
+        "d": "I let them see my anger."
+      }
+    },
+    "q16": {
+      "text": "Order 66 has destroyed the Jedi Order. Where do you hide?",
+      "options": {
+        "a": "On a remote moon, quietly helping the people who live there.",
+        "b": "On a smuggler's ship, with a crew that becomes my family.",
+        "c": "In the underworld, in plain sight among the bounty hunters.",
+        "d": "In ancient ruins, saving what is left of the Jedi's knowledge."
+      }
+    },
+    "q17": {
+      "text": "What do you hold on to from your life as a Jedi?",
+      "options": {
+        "a": "The stories, and my talent for getting out of trouble.",
+        "b": "My oath. It still counts, even with no Order left.",
+        "c": "My lightsaber, hidden but always within reach.",
+        "d": "The daily meditation. The Force is still with me."
+      }
+    },
+    "q18": {
+      "text": "You find a Sith holocron. What do you do with it?",
+      "options": {
+        "a": "Leave it closed and help heal the place it has poisoned.",
+        "b": "Open it. Power is power.",
+        "c": "Lock it away under my own guard, so nobody else can use it.",
+        "d": "Study it, very carefully. I want to know how it works."
+      }
+    },
+    "q19": {
+      "text": "An Inquisitor tracks you down. What do you do?",
+      "options": {
+        "a": "Disarm them, then heal the crystals in their blade.",
+        "b": "Fight to the finish. They picked the wrong target.",
+        "c": "Speak to the Jedi they used to be.",
+        "d": "Draw them away from the people who sheltered me."
+      }
+    },
+    "q20": {
+      "text": "Your old master has turned to the dark side. How do you face them?",
+      "options": {
+        "a": "I admit that I understand why they fell, and why I did not.",
+        "b": "I remind them of the good days. I refuse to give up on them.",
+        "c": "I find out what turned them before I act.",
+        "d": "I defeat them. The student has to surpass the master."
+      }
+    },
+    "q21": {
+      "text": "You join the Rebel Alliance. Which job do you take?",
+      "options": {
+        "a": "Guarding the convoys that carry refugees.",
+        "b": "Advising the leaders and keeping hope alive.",
+        "c": "Working as a spy, known only by a code name.",
+        "d": "Flying the first fighter into every attack."
+      }
+    },
+    "q22": {
+      "text": "Your hyperdrive fails while a Star Destroyer closes in. What do you do?",
+      "options": {
+        "a": "Hail the Star Destroyer and bluff its captain.",
+        "b": "Reroute the power and fix it. I know this ship.",
+        "c": "Fly straight into the nearest asteroid field.",
+        "d": "Steady the crew and trust in the Force."
+      }
+    },
+    "q23": {
+      "text": "A stormtrooper patrol demands that you hand over a frightened child. How do you respond?",
+      "options": {
+        "a": "I use a gentle mind trick, and the patrol moves along.",
+        "b": "I pretend to agree, then vanish with the child.",
+        "c": "I step in front of the child and ignite my lightsaber.",
+        "d": "I make sure this patrol never threatens anyone again."
+      }
+    },
+    "q24": {
+      "text": "The mission failed and the Empire won the day. How do you spend the night?",
+      "options": {
+        "a": "Alone under the stars, letting the grief pass through me.",
+        "b": "Planning the strike that will make them pay.",
+        "c": "Going over the mission until I find the mistake.",
+        "d": "By the fire with everyone, telling stories about those we lost."
+      }
+    },
+    "q25": {
+      "text": "The Empire attacks Echo Base on Hoth. What do you go back in for?",
+      "options": {
+        "a": "The tauntauns that everyone else forgot.",
+        "b": "Anyone who is still inside, however dangerous it is.",
+        "c": "The battle plans. Without them, we lose the war.",
+        "d": "Nothing. I stay to face whoever is leading the attack."
+      }
+    },
+    "q26": {
+      "text": "The war is over. Where do you settle?",
+      "options": {
+        "a": "In a snowy mountain temple, open to anyone who needs healing.",
+        "b": "In a treetop village on Endor, where the party never quite ends.",
+        "c": "On Nar Shaddaa, where the city lights never go out.",
+        "d": "In a workshop full of droids, star maps and half-finished projects."
+      }
+    },
+    "q27": {
+      "text": "The Force shows you a dark vision of the future. What do you do?",
+      "options": {
+        "a": "Set off to find the place it showed me.",
+        "b": "Prepare to defend the people I saw in it.",
+        "c": "Look deeper, even into the parts that scare me.",
+        "d": "Let it be. The future is always in motion."
+      }
+    },
+    "q28": {
+      "text": "A Sith Lord offers to teach you. What tempts you most?",
+      "options": {
+        "a": "Very little. I have seen what the dark side costs.",
+        "b": "The freedom to feel everything, with no apology.",
+        "c": "The power to end the chaos and bring order.",
+        "d": "The secrets that no Jedi would ever share."
+      }
+    },
+    "q29": {
+      "text": "A holocron will tell future Jedi about you. What should it say?",
+      "options": {
+        "a": "\"They left the path they were given and found a better one.\"",
+        "b": "\"Nobody ever defeated them.\"",
+        "c": "\"Their teachings still guide us.\"",
+        "d": "\"They stood up when it counted.\""
+      }
+    },
+    "q30": {
+      "text": "Peace has come, and you ignite your lightsaber one more time. What do you feel?",
+      "options": {
+        "a": "The light and the dark in me, finally in balance.",
+        "b": "Joy, as if I just met an old friend.",
+        "c": "Quiet certainty. The work has paid off.",
+        "d": "Destiny. This was always going to be mine."
+      }
+    }
+  }
+}

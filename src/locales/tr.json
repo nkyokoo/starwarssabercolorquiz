@@ -1,0 +1,408 @@
+{
+  "ui": {
+    "pageTitle": "Işın kılıcı testi",
+    "pageDescription": "30 soruyu yanıtla, 8 ışın kılıcı renginden hangisinin kişiliğine uyduğunu öğren. Star Wars hayranları için ücretsiz, resmî olmayan bir test.",
+    "language": "Dil",
+    "introTitle": "Senin ışın kılıcın ne renk?",
+    "disclaimer": "Renkler Star Wars evreninden esinlenmiştir. Test sana en uygun rengi bulmak için elinden geleni yapar, ama bunun yalnızca bir tahmin olduğunu unutma.",
+    "sourceCode": "Kodu {link} üzerinde bulabilirsin.",
+    "start": "Teste başla",
+    "progress": "Soru {current} / {total}",
+    "back": "Geri",
+    "next": "İleri",
+    "seeResult": "Işın kılıcını gör",
+    "restart": "Baştan başla",
+    "restartWarning": "Bu işlem yanıtlarını siler.",
+    "restartConfirm": "Sil ve baştan başla",
+    "restartCancel": "Devam et",
+    "closeSecond": "{traits}, {touch}",
+    "strength": "Güçlü yanın",
+    "challenge": "Seni zorlayan yön",
+    "lore": "Rengin hikâyesi",
+    "wielders": "Kullananlar",
+    "legends": "{name} (Legends)",
+    "ranking": "Her renkle uyumun",
+    "rankingNote": "Her renk ayrı puanlanır, bu yüzden toplam %100 etmez.",
+    "again": "Testi tekrar çöz"
+  },
+  "chapters": {
+    "gathering": "Toplanma",
+    "temple": "Jedi Tapınağı",
+    "cloneWars": "Klon Savaşları",
+    "fall": "Düzen'in Çöküşü",
+    "rebellion": "İsyan",
+    "destiny": "Kaderin"
+  },
+  "colors": {
+    "blue": {
+      "name": "Mavi",
+      "title": "Muhafız",
+      "traits": "cesur, sadık, ilkeli",
+      "touch": "bir tutam mavi",
+      "description": "Başkaları geri çekilirken sen öne çıkarsın. Jedi Muhafızları gibi kılıcını başkaları için bir kalkan olarak görür, bedeli olsa bile sözünü tutarsın.",
+      "strength": "En önemli anda sarsılmazsın.",
+      "challenge": "Hiçbir zaman yalnızca sana ait olmayan yükleri taşırsın.",
+      "lore": "Mavi, Jedi'lar arasında en yaygın kılıç renklerinden biridir. Legends'ta, kendini savaşa ve başkalarını korumaya adayan Jedi Muhafızlarının rengidir."
+    },
+    "green": {
+      "name": "Yeşil",
+      "title": "Elçi",
+      "traits": "sabırlı, bilge, anlayışlı",
+      "touch": "bir tutam yeşil",
+      "description": "Kazanmadan önce anlamak istersin. Jedi Elçileri gibi kılıçtan çok Güç'e güvenir, çoğu zaman yalnızca varlığınla ortamı sakinleştirirsin.",
+      "strength": "Sorunun ardındaki insanı görürsün.",
+      "challenge": "Netliği o kadar uzun beklersin ki an geçip gidebilir.",
+      "lore": "Yeşil, maviyle birlikte Jedi'larda en sık görülen renktir. Legends'ta, diplomasiyi ve Güç'ü incelemeyi tercih eden Jedi Elçilerinin (Consulars) rengidir."
+    },
+    "purple": {
+      "name": "Mor",
+      "title": "Sınırda Yürüyen",
+      "traits": "karmaşık, yoğun, bağımsız",
+      "touch": "bir tutam mor",
+      "description": "Aydınlık ile karanlık arasındaki çizginin yakınında kendini evinde hissedersin. Kendi gölgelerini tanır ve onlardan yararlanırsın, kendi kurallarına uyar, başkalarının yalnızca düşündüğünü söylersin.",
+      "strength": "İki gerçeği aynı anda taşıyabilirsin.",
+      "challenge": "İnsanları uzakta tutar, sonra neden uzak geldiklerini merak edersin.",
+      "lore": "Mor nadirdir. En ünlü kullanıcısı Mace Windu, içteki karanlığı aydınlığın silahına dönüştüren Vaapad ile savaşırdı. Hayranlar bu rengi çoğu zaman iki tarafın dengesi olarak görür."
+    },
+    "yellow": {
+      "name": "Sarı",
+      "title": "Nöbetçi",
+      "traits": "becerikli, meraklı, titiz",
+      "touch": "bir tutam sarı",
+      "description": "Her şeyin gerçekte nasıl çalıştığını bilmek istersin. Jedi Nöbetçileri gibi Güç'ü pratik becerilerle birleştirir, başkalarının zorla çözmeye çalıştığını hazırlıkla çözersin.",
+      "strength": "Neredeyse her zaman bir planın, bir de yedeğin vardır.",
+      "challenge": "Kanıtlara, kalbine olduğundan daha kolay güvenirsin.",
+      "lore": "Maskeli Jedi Tapınağı Muhafızları sarı kılıç taşırdı, Rey de kendininkini yaptı. Legends'ta, Güç'ü teknoloji ve gizlilik gibi becerilerle birleştiren Jedi Nöbetçilerinin (Sentinels) rengidir."
+    },
+    "orange": {
+      "name": "Turuncu",
+      "title": "Yol Arayan",
+      "traits": "sıcakkanlı, spontane, iyimser",
+      "touch": "bir tutam turuncu",
+      "description": "Güç nereye götürürse oraya gider, yolda dostlar edinirsin. Yol Arayanlar gibi görev talimatından çok kendi yoluna güvenir, kötü ihtimallere gülüp geçersin.",
+      "strength": "Çevrendeki herkesin zor günlerini hafifletirsin.",
+      "challenge": "Bazen nereye düşeceğine bakmadan atlarsın.",
+      "lore": "Turuncu çok nadirdir ve resmî hikâyede belirli bir anlamı yoktur. Bu test onu Yol Arayanlar'la (Wayseekers) ilişkilendirir: Konsey'den emir almak yerine Güç'ün yönlendirdiği yere tek başına giden Jedi'lar."
+    },
+    "red": {
+      "name": "Kırmızı",
+      "title": "Sith",
+      "traits": "tutkulu, azimli, korkusuz",
+      "touch": "bir tutam kırmızı",
+      "description": "Her şeyi sonuna kadar hisseder ve bunu güce çevirirsin. Ne istediğini bilir, söylersin; engeller de genelde seninle karşılaştığına pişman olur. Tutku sayesinde güç kazanırsın.",
+      "strength": "İraden, başka kimsenin kıpırdatamadığını yerinden oynatır.",
+      "challenge": "Savaşı kazanıp uğruna savaştığın insanları kaybedebilirsin.",
+      "lore": "Kyber kristalleri doğaları gereği kırmızı değildir. Karanlık tarafı kullanan kişi, kristal “kanayıp” kızarana kadar içine öfke, korku ve nefret akıtır."
+    },
+    "white": {
+      "name": "Beyaz",
+      "title": "Şifacı",
+      "traits": "dingin, bağışlayıcı, kendiyle barışık",
+      "touch": "bir tutam beyaz",
+      "description": "Çok şey yaşadın ve daha nazik olmayı seçtin. Ahsoka gibi her emirden önce vicdanını dinler, başkalarının kırık bıraktığını onarırsın.",
+      "strength": "Vazgeçmeden bırakmayı bilirsin.",
+      "challenge": "Yardım isteyebilecekken geri çekilirsin.",
+      "lore": "Jedi Düzeni'nden ayrılan Ahsoka Tano bir Engizisyoncu'yu yendi ve onun kırmızı ışın kılıcındaki kristalleri arındırdı. İyileşen kristaller beyaza döndü."
+    },
+    "black": {
+      "name": "Siyah",
+      "title": "Mand'alor",
+      "traits": "stratejik, otorite sahibi, hırslı",
+      "touch": "bir tutam siyah",
+      "description": "Senin kılıcın Karanlık Kılıç ve yerin en önde. Birkaç hamle sonrasını düşünür, sonucun sorumluluğunu üstlenir, kalıcı şeyler kurarsın.",
+      "strength": "Kimse ne yapacağını bilmediğinde herkes sana bakar.",
+      "challenge": "Kontrolü, hak edenlerle bile paylaşmakta zorlanırsın.",
+      "lore": "Eşi olmayan Karanlık Kılıç'ı ilk Mandaloryalı Jedi olan Tarre Vizsla yaptı. Mandalore'u yönetme hakkının simgesi oldu ve geleneğe göre dövüşte kazanılır."
+    }
+  },
+  "wielders": {
+    "obiWanKenobi": "Obi-Wan Kenobi",
+    "anakinSkywalker": "Anakin Skywalker",
+    "yoda": "Yoda",
+    "quiGonJinn": "Qui-Gon Jinn",
+    "lukeSkywalker": "Luke Skywalker",
+    "maceWindu": "Mace Windu",
+    "jediTempleGuards": "Jedi Tapınağı Muhafızları",
+    "rey": "Rey",
+    "yaddle": "Yaddle",
+    "ploKoon": "Plo Koon",
+    "darthVader": "Darth Vader",
+    "darthMaul": "Darth Maul",
+    "ahsokaTano": "Ahsoka Tano",
+    "tarreVizsla": "Tarre Vizsla",
+    "boKatanKryze": "Bo-Katan Kryze",
+    "dinDjarin": "Din Djarin"
+  },
+  "questions": {
+    "q01": {
+      "text": "Kyber kristalini bulmak için Ilum'daki kristal mağaraya giriyorsun. Nasıl ararsın?",
+      "options": {
+        "a": "Sabit bir tempoyla yürür, yolda diğer çırakları kollarım.",
+        "b": "Durur, nefes alır, kristalin beni çağırmasını beklerim.",
+        "c": "Herkesin kaçındığı karanlık tünele girerim.",
+        "d": "Çekim kaybolmadan ona doğru koşarım."
+      }
+    },
+    "q02": {
+      "text": "Mağaranın girişi donarak kapanıyor ve bir çırak hâlâ içeride. Ne yaparsın?",
+      "options": {
+        "a": "Herkesi uzaklaştırır, işi tek başıma hallederim.",
+        "b": "Buzu açık tutacak bir şey bulur, zaman kazanırım.",
+        "c": "Hiç düşünmeden tekrar içeri dalarım.",
+        "d": "Sakince seslenir, sesimle onu dışarı yönlendiririm."
+      }
+    },
+    "q03": {
+      "text": "Mağara sana en büyük korkunun görüntüsünü gösteriyor. Ne görüyorsun?",
+      "options": {
+        "a": "Öğüdüme uyup bu yüzden mahvolan birini.",
+        "b": "Olmadığım birine dönüşmek zorunda kalan kendimi.",
+        "c": "Dostlarını kurtarmaya geç kalan kendimi.",
+        "d": "Güçsüz kalmış kendimi."
+      }
+    },
+    "q04": {
+      "text": "Işın kılıcı yapımını öğreten yaşlı droid Huyang, parça çekmecelerini açıyor. Ne yaparsın?",
+      "options": {
+        "a": "Fazlalığı olmayan, sade ve hafif bir kabza.",
+        "b": "Saygı uyandıran, heybetli bir kabza.",
+        "c": "Her parça oturana dek ayarlanmış, hassas bir kabza.",
+        "d": "Her dostumla takas ettiğim küçük bir parçayı taşıyan bir kabza."
+      }
+    },
+    "q05": {
+      "text": "Kristalin elinde uğulduyor. Sanki ne söylüyor?",
+      "options": {
+        "a": "“Büyü ve başkalarının büyümesine yardım et.”",
+        "b": "“Başkalarının duramadığı yerde dur.”",
+        "c": "“Başkaları seni izleyecek.”",
+        "d": "“Kendini asla tutma.”"
+      }
+    },
+    "q06": {
+      "text": "Coruscant'taki Jedi Tapınağı'nın en sevdiğin yeri neresi olur?",
+      "options": {
+        "a": "Trafiğin çok üstünde, sessiz bir kule.",
+        "b": "Gürültü ve dostlarla dolu yemekhane.",
+        "c": "Eski sırların saklandığı en alt katlar.",
+        "d": "Arşivler, izin gerektiren bölümleri de dahil."
+      }
+    },
+    "q07": {
+      "text": "Hangi ışın kılıcı formunda ustalaşmak istersin?",
+      "options": {
+        "a": "Ataru. Akrobatik, şaşırtıcı ve hep hareket hâlinde.",
+        "b": "Soresu. Hiçbir şeyin geçemediği sımsıkı bir savunma.",
+        "c": "Vaapad. Kendi karanlığını, ona yenilmeden yönlendirir.",
+        "d": "Niman. Sakin ve dengeli, Güç'e yer bırakır."
+      }
+    },
+    "q08": {
+      "text": "Deneme savaşında bir grup çırağa liderlik ediyorsun. Nasıl bir yol izlersin?",
+      "options": {
+        "a": "Kimsenin yaralanmaması, kimin kazandığından önemli.",
+        "b": "Karşı taraf hazır olmadan hemen saldırırım.",
+        "c": "Herkese bir konum ve tek, net bir emir veririm.",
+        "d": "Eğitim salonunun kendisini tuzağa çeviririm."
+      }
+    },
+    "q09": {
+      "text": "Jedi Yasası der ki: “Duygu yoktur, huzur vardır.” Ne düşünüyorsun?",
+      "options": {
+        "a": "Huzuru kendim bulmalıyım. Ezberden okumak yetmez.",
+        "b": "Huzur bir yalandır. Beni güçlü kılan tutkudur.",
+        "c": "Huzur, duyguları gömmekten değil anlamaktan gelir.",
+        "d": "Her şeyi hissedip yine de başkalarına karşı görevimi yapabilirim."
+      }
+    },
+    "q10": {
+      "text": "Jedi Konseyi inandığın bir görevi yasaklıyor. Ne yaparsın?",
+      "options": {
+        "a": "Konsey karşı çıksa da Güç'ün iradesine uyarım.",
+        "b": "Dostlarım tehlikedeyse yine de giderim.",
+        "c": "Nedenlerini sorar, sonra sessizce kendim araştırırım.",
+        "d": "Bu kararlar bana kalana kadar yükselirim."
+      }
+    },
+    "q11": {
+      "text": "Klon askerlerin senin hakkında ne diyor?",
+      "options": {
+        "a": "“General ilk giren, son çıkandır.”",
+        "b": "“General adlarımızı bilir ve bizi dinler.”",
+        "c": "“Generalin ne düşündüğünü kimse bilmez.”",
+        "d": "“Generalin planı hep aynı: hücum.”"
+      }
+    },
+    "q12": {
+      "text": "Bir Ayrılıkçı droid ordusu bir köyü kuşatıyor. Planın ne?",
+      "options": {
+        "a": "Komutanlarının karşısına tek başıma çıkıp orada bitirmek.",
+        "b": "Droidleri yöneten sinyali bozmak.",
+        "c": "Tanklarından birini çalıp doğaçlama yapmak.",
+        "d": "Köylüleri savaşmadan eski tünellerden çıkarmak."
+      }
+    },
+    "q13": {
+      "text": "Padawan'ın bir emre karşı geliyor ve bu hayat kurtarıyor. Ona ne dersin?",
+      "options": {
+        "a": "“Nasıl bildiğini anlat.”",
+        "b": "“Ben katılmasam bile o içgüdüye güven.”",
+        "c": "“Seninle gurur duyuyorum. Bir dahaki sefere beni de götür.”",
+        "d": "“Güzel. Önemli olan kazanmak.”"
+      }
+    },
+    "q14": {
+      "text": "Coruscant'ta boş bir gecen var. Seni nerede buluruz?",
+      "options": {
+        "a": "Jedi olduğumu kimsenin bilmediği bir yerde.",
+        "b": "Senato'da, gerçek güce sahip insanların yanında.",
+        "c": "Hangarda, astromekimle birlikte avcı gemimi ayarlarken.",
+        "d": "79's barında, klonlarla kutlama yaparken."
+      }
+    },
+    "q15": {
+      "text": "Bir Ayrılıkçı lideri yakalıyorsun. Onu nasıl konuşturursun?",
+      "options": {
+        "a": "Yemeğimi paylaşır, memleketini sorarım.",
+        "b": "Adil bir yargılama sözü verir, sözümü de tutarım.",
+        "c": "Uzun vadeli planıma yarayan bir anlaşma öneririm.",
+        "d": "Öfkemi görmesine izin veririm."
+      }
+    },
+    "q16": {
+      "text": "Emir 66, Jedi Düzeni'ni yok etti. Nerede saklanırsın?",
+      "options": {
+        "a": "Uzak bir ayda, orada yaşayanlara sessizce yardım ederek.",
+        "b": "Bir kaçakçı gemisinde, ailem olan bir mürettebatla.",
+        "c": "Yeraltı dünyasında, göz önünde, ödül avcılarının arasında.",
+        "d": "Eski harabelerde, Jedi bilgisinden kalanı kurtararak."
+      }
+    },
+    "q17": {
+      "text": "Jedi hayatından neyi bırakmazsın?",
+      "options": {
+        "a": "Hikâyeleri ve beladan sıyrılma yeteneğimi.",
+        "b": "Yeminimi. Düzen kalmasa da hâlâ geçerli.",
+        "c": "Işın kılıcımı; saklı ama hep elimin altında.",
+        "d": "Günlük meditasyonu. Güç hâlâ benimle."
+      }
+    },
+    "q18": {
+      "text": "Bir Sith holokronu buluyorsun. Onunla ne yaparsın?",
+      "options": {
+        "a": "Kapalı bırakır, zehirlediği yerin iyileşmesine yardım ederim.",
+        "b": "Açarım. Güç güçtür.",
+        "c": "Başka kimse kullanamasın diye kilitler, başında dururum.",
+        "d": "Çok dikkatle incelerim. Nasıl çalıştığını bilmek istiyorum."
+      }
+    },
+    "q19": {
+      "text": "Bir Engizisyoncu izini buluyor. Ne yaparsın?",
+      "options": {
+        "a": "Onu silahsız bırakır, sonra kılıcındaki kristalleri iyileştiririm.",
+        "b": "Sonuna kadar dövüşürüm. Yanlış hedefi seçti.",
+        "c": "Bir zamanlar olduğu Jedi'a seslenirim.",
+        "d": "Onu, bana kucak açan insanlardan uzağa çekerim."
+      }
+    },
+    "q20": {
+      "text": "Eski ustan karanlık tarafa geçti. Onun karşısına nasıl çıkarsın?",
+      "options": {
+        "a": "Neden düştüğünü ve benim neden düşmediğimi anladığımı kabul ederim.",
+        "b": "Ona güzel günleri hatırlatırım. Ondan vazgeçmem.",
+        "c": "Harekete geçmeden önce onu neyin değiştirdiğini öğrenirim.",
+        "d": "Onu yenerim. Öğrenci ustasını aşmalıdır."
+      }
+    },
+    "q21": {
+      "text": "Asi İttifakı'na katılıyorsun. Hangi görevi alırsın?",
+      "options": {
+        "a": "Mülteci konvoylarını korumak.",
+        "b": "Liderlere yol göstermek ve umudu canlı tutmak.",
+        "c": "Yalnızca bir kod adıyla casusluk yapmak.",
+        "d": "Her saldırıda en öndeki avcı gemisini uçurmak."
+      }
+    },
+    "q22": {
+      "text": "Bir Yıldız Destroyeri yaklaşırken hipersürücün bozuluyor. Ne yaparsın?",
+      "options": {
+        "a": "Destroyeri arar, kaptanına blöf yaparım.",
+        "b": "Enerjiyi yönlendirip onarırım. Bu gemiyi tanırım.",
+        "c": "Doğruca en yakın asteroit alanına uçarım.",
+        "d": "Mürettebatı yatıştırır, Güç'e güvenirim."
+      }
+    },
+    "q23": {
+      "text": "Bir stormtrooper devriyesi korkmuş bir çocuğu teslim etmeni istiyor. Ne yaparsın?",
+      "options": {
+        "a": "Hafif bir zihin oyunu yaparım, devriye yoluna gider.",
+        "b": "Kabul etmiş gibi yapar, sonra çocukla ortadan kaybolurum.",
+        "c": "Çocuğun önüne geçer, ışın kılıcımı açarım.",
+        "d": "Bu devriyenin bir daha kimseyi tehdit edememesini sağlarım."
+      }
+    },
+    "q24": {
+      "text": "Görev başarısız oldu, İmparatorluk kazandı. Geceyi nasıl geçirirsin?",
+      "options": {
+        "a": "Yıldızların altında yalnız, kederime zaman tanıyarak.",
+        "b": "Onlara bedelini ödetecek saldırıyı planlayarak.",
+        "c": "Hatayı bulana kadar görevi gözden geçirerek.",
+        "d": "Herkesle ateş başında, yitirdiklerimizin hikâyelerini anlatarak."
+      }
+    },
+    "q25": {
+      "text": "İmparatorluk Hoth'taki Echo Üssü'ne saldırıyor. Ne için geri girersin?",
+      "options": {
+        "a": "Herkesin unuttuğu tauntaunlar için.",
+        "b": "Ne kadar tehlikeli olursa olsun, içeride kalan herkes için.",
+        "c": "Savaş planları için. Onlarsız savaşı kaybederiz.",
+        "d": "Hiçbir şey için. Saldırıyı yönetenle yüzleşmek için kalırım."
+      }
+    },
+    "q26": {
+      "text": "Savaş bitti. Nereye yerleşirsin?",
+      "options": {
+        "a": "Karlı dağlarda, şifaya ihtiyacı olan herkese açık bir tapınağa.",
+        "b": "Endor'da, eğlencenin hiç tam bitmediği ağaç tepesindeki bir köye.",
+        "c": "Şehir ışıklarının hiç sönmediği Nar Shaddaa'ya.",
+        "d": "Droidler, yıldız haritaları ve yarım kalmış projelerle dolu bir atölyeye."
+      }
+    },
+    "q27": {
+      "text": "Güç sana geleceğin karanlık bir görüntüsünü gösteriyor. Ne yaparsın?",
+      "options": {
+        "a": "Bana gösterdiği yeri bulmak için yola çıkarım.",
+        "b": "Onda gördüğüm insanları savunmaya hazırlanırım.",
+        "c": "Beni korkutan yerlere bile daha derin bakarım.",
+        "d": "Oluruna bırakırım. Gelecek hep hareket hâlindedir."
+      }
+    },
+    "q28": {
+      "text": "Bir Sith Lordu sana eğitim vermeyi teklif ediyor. Seni en çok ne cezbeder?",
+      "options": {
+        "a": "Çok az şey. Karanlık tarafın bedelini gördüm.",
+        "b": "Özür dilemeden her şeyi hissetme özgürlüğü.",
+        "c": "Kaosu bitirip düzen getirme gücü.",
+        "d": "Hiçbir Jedi'ın paylaşmayacağı sırlar."
+      }
+    },
+    "q29": {
+      "text": "Bir holokron gelecekteki Jedi'lara seni anlatacak. Ne demeli?",
+      "options": {
+        "a": "“Verilen yolu bıraktı ve daha iyisini buldu.”",
+        "b": "“Onu hiç kimse yenemedi.”",
+        "c": "“Öğrettikleri bize hâlâ yol gösteriyor.”",
+        "d": "“Gerektiğinde öne çıktı.”"
+      }
+    },
+    "q30": {
+      "text": "Barış geldi ve ışın kılıcını bir kez daha açıyorsun. Ne hissediyorsun?",
+      "options": {
+        "a": "İçimdeki aydınlık ve karanlığın sonunda dengede olduğunu.",
+        "b": "Eski bir dostla karşılaşmış gibi sevinç.",
+        "c": "Sessiz bir güven. Emekler karşılığını verdi.",
+        "d": "Kader. Bu hep benim olacaktı."
+      }
+    }
+  }
+}

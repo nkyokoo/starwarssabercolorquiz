@@ -1,0 +1,408 @@
+{
+  "ui": {
+    "pageTitle": "Lightsaber-quiz",
+    "pageDescription": "Beantwoord 30 vragen en ontdek welke van de 8 lightsaber-kleuren bij je persoonlijkheid past. Een gratis, onofficiële quiz voor fans van Star Wars.",
+    "language": "Taal",
+    "introTitle": "Welke lightsaber-kleur ben jij?",
+    "disclaimer": "De kleuren zijn geïnspireerd op de verhalen van Star Wars. De quiz doet zijn best om jouw kleur te vinden, maar onthoud dat het een schatting is.",
+    "sourceCode": "De code staat op {link}.",
+    "start": "Start de quiz",
+    "progress": "Vraag {current} van {total}",
+    "back": "Terug",
+    "next": "Volgende",
+    "seeResult": "Bekijk je lightsaber",
+    "restart": "Opnieuw beginnen",
+    "restartWarning": "Hiermee wis je je antwoorden.",
+    "restartConfirm": "Wissen en opnieuw beginnen",
+    "restartCancel": "Doorgaan",
+    "closeSecond": "{traits}, {touch}",
+    "strength": "Jouw kracht",
+    "challenge": "Jouw uitdaging",
+    "lore": "Het verhaal erachter",
+    "wielders": "Gedragen door",
+    "legends": "{name} (Legends)",
+    "ranking": "Hoe goed je bij elke kleur past",
+    "rankingNote": "Elke kleur krijgt een eigen score, dus samen is het geen 100%.",
+    "again": "Nog een keer spelen"
+  },
+  "chapters": {
+    "gathering": "De Samenkomst",
+    "temple": "De Jedi-tempel",
+    "cloneWars": "De Kloonoorlogen",
+    "fall": "De val van de Orde",
+    "rebellion": "De Rebellie",
+    "destiny": "Jouw lot"
+  },
+  "colors": {
+    "blue": {
+      "name": "Blauw",
+      "title": "De Beschermer",
+      "traits": "moedig, loyaal, principieel",
+      "touch": "met een vleugje blauw",
+      "description": "Jij stapt naar voren als anderen terugdeinzen. Net als de Jedi-beschermers zie je je zwaard als een schild voor anderen, en je houdt je woord, ook als het je iets kost.",
+      "strength": "Je blijft standvastig als het er echt toe doet.",
+      "challenge": "Je draagt lasten die nooit alleen van jou waren.",
+      "lore": "Blauw is een van de meest voorkomende kleuren bij de Jedi. In Legends is het de kleur van de Jedi-beschermers (Guardians), die zich wijdden aan de strijd en de verdediging van anderen."
+    },
+    "green": {
+      "name": "Groen",
+      "title": "De Consul",
+      "traits": "geduldig, wijs, empathisch",
+      "touch": "met een vleugje groen",
+      "description": "Je wilt eerst begrijpen en dan pas winnen. Net als de Jedi-consuls vertrouw je meer op de Kracht dan op je zwaard, en vaak breng je rust in een ruimte door er gewoon te zijn.",
+      "strength": "Je ziet de mens achter het probleem.",
+      "challenge": "Je kunt zo lang op duidelijkheid wachten dat het moment voorbijgaat.",
+      "lore": "Groen is samen met blauw de kleur die je het vaakst bij de Jedi ziet. In Legends is het de kleur van de Jedi-consuls (Consulars), die de voorkeur gaven aan diplomatie en de studie van de Kracht."
+    },
+    "purple": {
+      "name": "Paars",
+      "title": "De Grensganger",
+      "traits": "complex, intens, onafhankelijk",
+      "touch": "met een vleugje paars",
+      "description": "Je voelt je thuis dicht bij de grens tussen licht en duister. Je kent je eigen schaduwen en zet ze in, je volgt je eigen code en je zegt wat anderen alleen denken.",
+      "strength": "Je kunt twee waarheden tegelijk vasthouden.",
+      "challenge": "Je houdt mensen op afstand en vraagt je dan af waarom ze ver weg voelen.",
+      "lore": "Paars is zeldzaam. De beroemdste drager, Mace Windu, vocht met Vaapad, een vorm die innerlijke duisternis omzet in een wapen van het licht. Fans zien de kleur vaak als een balans tussen beide kanten."
+    },
+    "yellow": {
+      "name": "Geel",
+      "title": "De Wachter",
+      "traits": "vindingrijk, nieuwsgierig, precies",
+      "touch": "met een vleugje geel",
+      "description": "Je wilt weten hoe dingen echt werken. Net als de Jedi-wachters combineer je de Kracht met praktische vaardigheden, en je lost met voorbereiding op wat anderen met geweld proberen.",
+      "strength": "Je hebt bijna altijd een plan, en een reserveplan.",
+      "challenge": "Je vertrouwt eerder op bewijs dan op je hart.",
+      "lore": "De gemaskerde bewakers van de Jedi-tempel droegen gele zwaarden, en Rey bouwde er zelf een. In Legends is het de kleur van de Jedi-wachters (Sentinels), die de Kracht combineerden met vaardigheden als techniek en sluipen."
+    },
+    "orange": {
+      "name": "Oranje",
+      "title": "De Padzoeker",
+      "traits": "warm, spontaan, optimistisch",
+      "touch": "met een vleugje oranje",
+      "description": "Je volgt de Kracht waar die je ook brengt, en onderweg verzamel je vrienden. Net als de padzoekers vertrouw je meer op je eigen weg dan op een briefing, en je lacht om slechte kansen.",
+      "strength": "Je maakt zware dagen lichter voor iedereen om je heen.",
+      "challenge": "Je springt soms voordat je hebt gekeken waar je landt.",
+      "lore": "Oranje is heel zeldzaam en heeft in de canon geen vaste betekenis. Deze quiz koppelt de kleur aan de padzoekers (Wayseekers), Jedi die alleen reizen waar de Kracht hen leidt, in plaats van bevelen van de Raad op te volgen."
+    },
+    "red": {
+      "name": "Rood",
+      "title": "De Sith",
+      "traits": "gepassioneerd, gedreven, onbevreesd",
+      "touch": "met een vleugje rood",
+      "description": "Je voelt alles heel intens en maakt er kracht van. Je weet wat je wilt, je zegt het ook, en obstakels hebben er meestal spijt van dat ze jou tegenkwamen. Door passie krijg je kracht.",
+      "strength": "Jouw wil verzet wat niemand anders in beweging krijgt.",
+      "challenge": "Je kunt het gevecht winnen en de mensen verliezen voor wie je vocht.",
+      "lore": "Kyberkristallen zijn van nature niet rood. Wie de duistere kant gebruikt, giet woede, angst en haat in een kristal tot het 'bloedt' en rood wordt."
+    },
+    "white": {
+      "name": "Wit",
+      "title": "De Genezer",
+      "traits": "sereen, vergevingsgezind, in balans met zichzelf",
+      "touch": "met een vleugje wit",
+      "description": "Je hebt het nodige meegemaakt, en je koos ervoor om zachter te worden. Net als Ahsoka volg je eerst je eigen geweten en dan pas een bevel, en je herstelt wat anderen kapot achterlaten.",
+      "strength": "Je kunt loslaten zonder op te geven.",
+      "challenge": "Je trekt je terug als je om hulp zou kunnen vragen.",
+      "lore": "Nadat Ahsoka Tano de Jedi-orde had verlaten, versloeg ze een Inquisiteur en zuiverde ze de kristallen uit zijn rode lightsaber. Eenmaal genezen werden ze wit."
+    },
+    "black": {
+      "name": "Zwart",
+      "title": "De Mand'alor",
+      "traits": "strategisch, gezaghebbend, ambitieus",
+      "touch": "met een vleugje zwart",
+      "description": "Jouw zwaard is de Darksaber, en jij bent gemaakt om te leiden. Je denkt meerdere zetten vooruit, neemt verantwoordelijkheid voor de uitkomst en bouwt dingen die moeten blijven.",
+      "strength": "Mensen kijken naar jou als niemand weet wat te doen.",
+      "challenge": "Je vindt het moeilijk om de controle te delen, zelfs met wie het verdiend heeft.",
+      "lore": "De unieke Darksaber werd gemaakt door Tarre Vizsla, de eerste Mandaloriaanse Jedi. Hij werd een symbool van het recht om over Mandalore te heersen, en volgens de traditie win je hem in een gevecht."
+    }
+  },
+  "wielders": {
+    "obiWanKenobi": "Obi-Wan Kenobi",
+    "anakinSkywalker": "Anakin Skywalker",
+    "yoda": "Yoda",
+    "quiGonJinn": "Qui-Gon Jinn",
+    "lukeSkywalker": "Luke Skywalker",
+    "maceWindu": "Mace Windu",
+    "jediTempleGuards": "Bewakers van de Jedi-tempel",
+    "rey": "Rey",
+    "yaddle": "Yaddle",
+    "ploKoon": "Plo Koon",
+    "darthVader": "Darth Vader",
+    "darthMaul": "Darth Maul",
+    "ahsokaTano": "Ahsoka Tano",
+    "tarreVizsla": "Tarre Vizsla",
+    "boKatanKryze": "Bo-Katan Kryze",
+    "dinDjarin": "Din Djarin"
+  },
+  "questions": {
+    "q01": {
+      "text": "Je gaat de kristalgrot op Ilum in om je kyberkristal te vinden. Hoe zoek je?",
+      "options": {
+        "a": "Ik loop in een rustig tempo en let onderweg op de andere leerlingen.",
+        "b": "Ik sta stil, adem en laat het kristal mij roepen.",
+        "c": "Ik neem de donkere tunnel die alle anderen vermeden.",
+        "d": "Ik ren naar de roep toe voordat die verdwijnt."
+      }
+    },
+    "q02": {
+      "text": "De ingang van de grot vriest dicht en een andere leerling is nog binnen. Wat doe je?",
+      "options": {
+        "a": "Alle anderen wegsturen en het alleen oplossen.",
+        "b": "Iets zoeken om het ijs open te houden en tijd te winnen.",
+        "c": "Zonder nadenken weer naar binnen duiken.",
+        "d": "Rustig roepen en de ander met mijn stem terugleiden."
+      }
+    },
+    "q03": {
+      "text": "De grot toont je een visioen van je grootste angst. Wat zie je?",
+      "options": {
+        "a": "Iemand die mijn raad volgde en eraan kapotging.",
+        "b": "Mezelf, gedwongen om iemand te worden die ik niet ben.",
+        "c": "Mezelf, te laat om mijn vrienden te redden.",
+        "d": "Mezelf, machteloos."
+      }
+    },
+    "q04": {
+      "text": "Huyang, de oude droid die lesgeeft in het bouwen van lightsabers, opent zijn lades vol onderdelen. Wat maak je?",
+      "options": {
+        "a": "Een eenvoudig, licht gevest zonder iets overbodigs.",
+        "b": "Een imposant gevest dat respect afdwingt.",
+        "c": "Een nauwkeurig gevest, afgesteld tot elk onderdeel past.",
+        "d": "Een gevest met een klein onderdeel dat ik met elk van mijn vrienden heb geruild."
+      }
+    },
+    "q05": {
+      "text": "Je kristal zoemt in je hand. Wat lijkt het te zeggen?",
+      "options": {
+        "a": "\"Groei, en help anderen groeien.\"",
+        "b": "\"Sta waar anderen dat niet kunnen.\"",
+        "c": "\"Anderen zullen je volgen.\"",
+        "d": "\"Houd je nooit in.\""
+      }
+    },
+    "q06": {
+      "text": "Welk deel van de Jedi-tempel op Coruscant wordt je favoriete plek?",
+      "options": {
+        "a": "Een stille toren, hoog boven het verkeer.",
+        "b": "De eetzaal, vol lawaai en vrienden.",
+        "c": "De onderste verdiepingen, waar de oude geheimen liggen.",
+        "d": "De Archieven, ook de delen waarvoor ik toestemming nodig heb."
+      }
+    },
+    "q07": {
+      "text": "Welke lightsaber-vorm wil je beheersen?",
+      "options": {
+        "a": "Ataru. Acrobatisch, verrassend en altijd in beweging.",
+        "b": "Soresu. Een verdediging zo dicht dat niets erdoor komt.",
+        "c": "Vaapad. Het gebruikt je eigen duisternis zonder eraan toe te geven.",
+        "d": "Niman. Kalm en in balans, met ruimte voor de Kracht."
+      }
+    },
+    "q08": {
+      "text": "Je leidt een groep leerlingen in een oefengevecht. Hoe pak je het aan?",
+      "options": {
+        "a": "Ik vind het belangrijker dat niemand gewond raakt dan wie er wint.",
+        "b": "Ik val meteen aan, voordat de andere kant klaar is.",
+        "c": "Ik geef iedereen een positie en één duidelijk bevel.",
+        "d": "Ik maak van de trainingszaal zelf een val."
+      }
+    },
+    "q09": {
+      "text": "De Jedi-code zegt: \"Er is geen emotie, er is vrede.\" Wat denk jij?",
+      "options": {
+        "a": "Vrede moet ik zelf vinden. Ik kan die niet zomaar opzeggen.",
+        "b": "Vrede is een leugen. Passie maakt mij sterk.",
+        "c": "Vrede komt van emoties begrijpen, niet van ze begraven.",
+        "d": "Ik kan alles voelen en toch mijn plicht tegenover anderen vervullen."
+      }
+    },
+    "q10": {
+      "text": "De Jedi-raad verbiedt een missie waarin jij gelooft. Wat doe je?",
+      "options": {
+        "a": "Ik volg de wil van de Kracht, ook als de Raad het er niet mee eens is.",
+        "b": "Ik ga toch als mijn vrienden in gevaar zijn.",
+        "c": "Ik vraag naar de redenen en zoek het daarna in stilte zelf uit.",
+        "d": "Ik werk me omhoog tot zulke beslissingen aan mij zijn."
+      }
+    },
+    "q11": {
+      "text": "Wat zeggen je kloonsoldaten over jou?",
+      "options": {
+        "a": "\"Onze generaal gaat als eerste naar binnen en als laatste naar buiten.\"",
+        "b": "\"Onze generaal kent onze namen, en luistert.\"",
+        "c": "\"Niemand weet ooit wat onze generaal denkt.\"",
+        "d": "\"Het plan van onze generaal is altijd: aanvallen.\""
+      }
+    },
+    "q12": {
+      "text": "Een droidleger van de Separatisten omsingelt een dorp. Wat is je plan?",
+      "options": {
+        "a": "Alleen op hun commandant afgaan en het daar beëindigen.",
+        "b": "Het signaal saboteren dat de droids aanstuurt.",
+        "c": "Een van hun tanks stelen en improviseren.",
+        "d": "De dorpelingen zonder gevecht door de oude tunnels naar buiten leiden."
+      }
+    },
+    "q13": {
+      "text": "Je Padawan negeert een bevel, en dat redt levens. Wat zeg je?",
+      "options": {
+        "a": "\"Vertel me hoe je het wist.\"",
+        "b": "\"Vertrouw op dat instinct, ook als ik het er niet mee eens ben.\"",
+        "c": "\"Ik ben trots op je. Neem me de volgende keer mee.\"",
+        "d": "\"Goed. Winnen is wat telt.\""
+      }
+    },
+    "q14": {
+      "text": "Je hebt één vrije avond op Coruscant. Waar vinden we je?",
+      "options": {
+        "a": "Ergens waar niemand weet dat ik een Jedi ben.",
+        "b": "In de Senaat, bij de mensen met de echte macht.",
+        "c": "In de hangar, waar ik met mijn astromech mijn sterrenjager afstel.",
+        "d": "Bij 79's, feestend met de klonen."
+      }
+    },
+    "q15": {
+      "text": "Je neemt een leider van de Separatisten gevangen. Hoe krijg je die aan het praten?",
+      "options": {
+        "a": "Ik deel een maaltijd en vraag naar het leven thuis.",
+        "b": "Ik beloof een eerlijk proces, en dat meen ik.",
+        "c": "Ik bied een deal aan die mijn langetermijnplan dient.",
+        "d": "Ik laat mijn woede zien."
+      }
+    },
+    "q16": {
+      "text": "Order 66 heeft de Jedi-orde vernietigd. Waar verstop je je?",
+      "options": {
+        "a": "Op een afgelegen maan, waar ik stilletjes de bewoners help.",
+        "b": "Op een smokkelschip, met een bemanning die mijn familie wordt.",
+        "c": "In de onderwereld, in het volle zicht tussen de premiejagers.",
+        "d": "In oude ruïnes, waar ik red wat er over is van de kennis van de Jedi."
+      }
+    },
+    "q17": {
+      "text": "Wat bewaar je uit je leven als Jedi?",
+      "options": {
+        "a": "De verhalen, en mijn talent om me uit de problemen te redden.",
+        "b": "Mijn eed. Die geldt nog, ook zonder de Orde.",
+        "c": "Mijn lightsaber, verborgen maar altijd binnen bereik.",
+        "d": "De dagelijkse meditatie. De Kracht is nog steeds met mij."
+      }
+    },
+    "q18": {
+      "text": "Je vindt een Sith-holocron. Wat doe je ermee?",
+      "options": {
+        "a": "Hem dicht laten en de plek helpen genezen die hij heeft vergiftigd.",
+        "b": "Hem openen. Macht is macht.",
+        "c": "Hem opsluiten en zelf bewaken, zodat niemand anders hem kan gebruiken.",
+        "d": "Hem bestuderen, heel voorzichtig. Ik wil weten hoe hij werkt."
+      }
+    },
+    "q19": {
+      "text": "Een Inquisiteur spoort je op. Wat doe je?",
+      "options": {
+        "a": "Hem ontwapenen en dan de kristallen in zijn zwaard genezen.",
+        "b": "Vechten tot het einde. Hij heeft het verkeerde doelwit gekozen.",
+        "c": "Praten met de Jedi die hij ooit was.",
+        "d": "Hem weglokken van de mensen die me onderdak gaven."
+      }
+    },
+    "q20": {
+      "text": "Je oude meester is overgegaan naar de duistere kant. Hoe treed je hem tegemoet?",
+      "options": {
+        "a": "Ik geef toe dat ik begrijp waarom hij viel, en waarom ik niet.",
+        "b": "Ik herinner hem aan de goede tijden. Ik weiger hem op te geven.",
+        "c": "Ik zoek uit wat hem veranderde voordat ik iets doe.",
+        "d": "Ik versla hem. De leerling moet de meester overtreffen."
+      }
+    },
+    "q21": {
+      "text": "Je sluit je aan bij de Rebellenalliantie. Welke taak neem je op je?",
+      "options": {
+        "a": "De konvooien met vluchtelingen bewaken.",
+        "b": "De leiders adviseren en de hoop levend houden.",
+        "c": "Spioneren, alleen bekend onder een codenaam.",
+        "d": "Bij elke aanval de voorste jager vliegen."
+      }
+    },
+    "q22": {
+      "text": "Je hyperdrive valt uit terwijl een Star Destroyer nadert. Wat doe je?",
+      "options": {
+        "a": "De Star Destroyer oproepen en bluffen tegen de kapitein.",
+        "b": "De energie omleiden en hem repareren. Ik ken dit schip.",
+        "c": "Recht het dichtstbijzijnde asteroïdenveld in vliegen.",
+        "d": "De bemanning kalmeren en op de Kracht vertrouwen."
+      }
+    },
+    "q23": {
+      "text": "Een patrouille stormtroopers eist dat je een bang kind uitlevert. Hoe reageer je?",
+      "options": {
+        "a": "Ik gebruik een zachte gedachtetruc en de patrouille loopt door.",
+        "b": "Ik doe alsof ik akkoord ga en verdwijn dan met het kind.",
+        "c": "Ik ga voor het kind staan en ontsteek mijn lightsaber.",
+        "d": "Ik zorg dat deze patrouille nooit meer iemand bedreigt."
+      }
+    },
+    "q24": {
+      "text": "De missie is mislukt en het Keizerrijk heeft gewonnen. Hoe breng je de nacht door?",
+      "options": {
+        "a": "Alleen onder de sterren, waar ik het verdriet de ruimte geef.",
+        "b": "Met het plannen van de aanval die hen laat boeten.",
+        "c": "Met het nalopen van de missie tot ik de fout vind.",
+        "d": "Met iedereen bij het vuur, met verhalen over wie we verloren."
+      }
+    },
+    "q25": {
+      "text": "Het Keizerrijk valt Echo Base op Hoth aan. Waarvoor ga je terug naar binnen?",
+      "options": {
+        "a": "Voor de tauntauns die alle anderen vergaten.",
+        "b": "Voor iedereen die nog binnen is, hoe gevaarlijk het ook is.",
+        "c": "Voor de strijdplannen. Zonder die plannen verliezen we de oorlog.",
+        "d": "Nergens voor. Ik blijf om het op te nemen tegen wie de aanval leidt."
+      }
+    },
+    "q26": {
+      "text": "De oorlog is voorbij. Waar ga je wonen?",
+      "options": {
+        "a": "In een tempel in besneeuwde bergen, open voor iedereen die genezing nodig heeft.",
+        "b": "In een dorp in de boomtoppen van Endor, waar het feest nooit helemaal stopt.",
+        "c": "Op Nar Shaddaa, waar de lichten van de stad nooit uitgaan.",
+        "d": "In een werkplaats vol droids, sterrenkaarten en half afgemaakte projecten."
+      }
+    },
+    "q27": {
+      "text": "De Kracht toont je een duister visioen van de toekomst. Wat doe je?",
+      "options": {
+        "a": "Op weg gaan naar de plek die het me liet zien.",
+        "b": "Me voorbereiden om de mensen te verdedigen die ik erin zag.",
+        "c": "Dieper kijken, zelfs naar de delen die me bang maken.",
+        "d": "Het loslaten. De toekomst is altijd in beweging."
+      }
+    },
+    "q28": {
+      "text": "Een Sith Lord biedt aan je te onderwijzen. Wat verleidt je het meest?",
+      "options": {
+        "a": "Heel weinig. Ik heb gezien wat de duistere kant kost.",
+        "b": "De vrijheid om alles te voelen, zonder excuses.",
+        "c": "De macht om de chaos te beëindigen en orde te brengen.",
+        "d": "De geheimen die geen Jedi ooit zou delen."
+      }
+    },
+    "q29": {
+      "text": "Een holocron zal toekomstige Jedi over jou vertellen. Wat moet hij zeggen?",
+      "options": {
+        "a": "\"Verliet het gegeven pad en vond een beter.\"",
+        "b": "\"Werd nooit verslagen.\"",
+        "c": "\"Leerde ons wat ons nog steeds leidt.\"",
+        "d": "\"Stond op toen het erop aankwam.\""
+      }
+    },
+    "q30": {
+      "text": "Er is vrede, en je ontsteekt je lightsaber nog één keer. Wat voel je?",
+      "options": {
+        "a": "Het licht en het duister in mij, eindelijk in balans.",
+        "b": "Vreugde, alsof ik net een oude vriend tegenkwam.",
+        "c": "Stille zekerheid. Het werk heeft geloond.",
+        "d": "Het lot. Dit was altijd voor mij bestemd."
+      }
+    }
+  }
+}

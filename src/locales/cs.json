@@ -1,0 +1,408 @@
+{
+  "ui": {
+    "pageTitle": "Kvíz o světelných mečích",
+    "pageDescription": "Odpověz na 30 otázek a zjisti, která z 8 barev světelného meče sedí k tvé povaze. Bezplatný neoficiální kvíz pro fanoušky Star Wars.",
+    "language": "Jazyk",
+    "introTitle": "Jakou barvu má tvůj světelný meč?",
+    "disclaimer": "Barvy vycházejí z příběhů Star Wars. Kvíz se ti snaží vybrat tu nejvhodnější, ale ber to jen jako odhad.",
+    "sourceCode": "Kód najdeš na {link}.",
+    "start": "Spustit kvíz",
+    "progress": "Otázka {current} z {total}",
+    "back": "Zpět",
+    "next": "Další",
+    "seeResult": "Ukázat můj světelný meč",
+    "restart": "Začít znovu",
+    "restartWarning": "Tím se smažou tvoje odpovědi.",
+    "restartConfirm": "Smazat a začít znovu",
+    "restartCancel": "Pokračovat",
+    "closeSecond": "{traits}, {touch}",
+    "strength": "Tvoje silná stránka",
+    "challenge": "Tvoje výzva",
+    "lore": "Příběh barvy",
+    "wielders": "Nositelé",
+    "legends": "{name} (Legends)",
+    "ranking": "Jak ti sedí jednotlivé barvy",
+    "rankingNote": "Každá barva se hodnotí zvlášť, takže součet není 100 %.",
+    "again": "Zopakovat kvíz"
+  },
+  "chapters": {
+    "gathering": "Shromáždění",
+    "temple": "Chrám Jedi",
+    "cloneWars": "Klonové války",
+    "fall": "Pád Řádu",
+    "rebellion": "Povstání",
+    "destiny": "Tvůj osud"
+  },
+  "colors": {
+    "blue": {
+      "name": "Modrá",
+      "title": "Strážce",
+      "traits": "odvaha, věrnost, zásadovost",
+      "touch": "s nádechem modré",
+      "description": "Když ostatní ustupují, ty vykročíš vpřed. Stejně jako strážci Jedi vidíš v čepeli štít pro druhé a držíš slovo, i když tě to něco stojí.",
+      "strength": "Zůstáváš oporou, když na tom nejvíc záleží.",
+      "challenge": "Neseš břemena, která nikdy nebyla jen tvoje.",
+      "lore": "Modrá patří k nejběžnějším barvám čepelí Jediů. V Legends je to barva strážců Jedi (Guardians), kteří se zasvětili boji a ochraně druhých."
+    },
+    "green": {
+      "name": "Zelená",
+      "title": "Konzul",
+      "traits": "trpělivost, moudrost, empatie",
+      "touch": "s nádechem zelené",
+      "description": "Nejdřív chceš pochopit, až pak vyhrát. Stejně jako konzulové Jedi věříš Síle víc než čepeli a často místnost uklidníš už jen svou přítomností.",
+      "strength": "Vidíš člověka za problémem.",
+      "challenge": "Na jasno dokážeš čekat tak dlouho, až ta chvíle pomine.",
+      "lore": "Zelená je spolu s modrou barvou, kterou u Jediů vidíme nejčastěji. V Legends je to barva konzulů Jedi (Consulars), kteří dávají přednost diplomacii a studiu Síly."
+    },
+    "purple": {
+      "name": "Fialová",
+      "title": "Poutník na hraně",
+      "traits": "složitost, intenzita, nezávislost",
+      "touch": "s nádechem fialové",
+      "description": "Cítíš se doma blízko hranice mezi světlem a tmou. Znáš své stíny a umíš je využít, řídíš se vlastním kodexem a říkáš, co si ostatní jen myslí.",
+      "strength": "Dokážeš unést dvě pravdy najednou.",
+      "challenge": "Držíš si lidi od těla a pak se divíš, proč působí vzdáleně.",
+      "lore": "Fialová je vzácná. Její nejslavnější nositel Mace Windu bojoval stylem Vaapad, který mění vnitřní temnotu ve zbraň světla. Fanoušci v ní často vidí rovnováhu obou stran."
+    },
+    "yellow": {
+      "name": "Žlutá",
+      "title": "Hlídač",
+      "traits": "vynalézavost, zvídavost, preciznost",
+      "touch": "s nádechem žluté",
+      "description": "Chceš vědět, jak věci doopravdy fungují. Stejně jako hlídači Jedi spojuješ Sílu s praktickými dovednostmi a přípravou řešíš to, co se jiní snaží vyřešit silou.",
+      "strength": "Skoro vždycky máš plán a k němu i záložní.",
+      "challenge": "Důkazům věříš snáz než vlastnímu srdci.",
+      "lore": "Maskovaní strážci chrámu Jedi nosili žluté čepele a vlastní si vyrobila i Rey. V Legends je to barva hlídačů Jedi (Sentinels), kteří spojují Sílu s dovednostmi, jako jsou technika a plížení."
+    },
+    "orange": {
+      "name": "Oranžová",
+      "title": "Hledač cesty",
+      "traits": "vřelost, spontánnost, optimismus",
+      "touch": "s nádechem oranžové",
+      "description": "Jdeš za Sílou, kamkoli tě vede, a cestou si děláš přátele. Stejně jako hledači cesty věříš vlastní cestě víc než zadání mise a mizivým šancím se směješ.",
+      "strength": "Všem kolem sebe ulehčuješ těžké dny.",
+      "challenge": "Někdy skočíš dřív, než se podíváš, kam dopadneš.",
+      "lore": "Oranžová je velmi vzácná a v kánonu nemá pevný význam. Tento kvíz ji spojuje s hledači cesty (Wayseekers), Jedii, kteří se vydávají sami tam, kam je vede Síla, místo aby plnili rozkazy Rady."
+    },
+    "red": {
+      "name": "Červená",
+      "title": "Sith",
+      "traits": "vášeň, odhodlání, nebojácnost",
+      "touch": "s nádechem červené",
+      "description": "Všechno prožíváš naplno a měníš to v sílu. Víš, co chceš, říkáš to nahlas a překážky obvykle litují, že tě potkaly. Skrze vášeň získáváš sílu.",
+      "strength": "Tvoje vůle pohne tím, čím nikdo jiný nepohne.",
+      "challenge": "Můžeš vyhrát boj a ztratit lidi, za které bojuješ.",
+      "lore": "Kyberové krystaly nejsou červené od přírody. Uživatel temné strany do krystalu vlévá hněv, strach a nenávist, dokud „nekrvácí“ a nezčervená."
+    },
+    "white": {
+      "name": "Bílá",
+      "title": "Léčitel",
+      "traits": "klid, odpuštění, vyrovnanost",
+      "touch": "s nádechem bílé",
+      "description": "Máš toho hodně za sebou a volíš větší laskavost. Stejně jako Ahsoka posloucháš své svědomí dřív než jakýkoli rozkaz a spravuješ to, co po jiných zůstalo rozbité.",
+      "strength": "Umíš něco pustit, a přesto se nevzdat.",
+      "challenge": "Stahuješ se do sebe, i když si můžeš říct o pomoc.",
+      "lore": "Když Ahsoka Tano opustila Řád Jedi, porazila inkvizitora a očistila krystaly z jeho červeného světelného meče. Uzdravené krystaly zbělely."
+    },
+    "black": {
+      "name": "Černá",
+      "title": "Mand'alor",
+      "traits": "strategie, autorita, ctižádost",
+      "touch": "s nádechem černé",
+      "description": "Tvoje čepel je Temný meč a tvoje místo je v čele. Myslíš o několik tahů napřed, neseš odpovědnost za výsledek a buduješ věci, které mají vydržet.",
+      "strength": "Lidé se dívají na tebe, když nikdo neví, co dělat.",
+      "challenge": "Těžko se dělíš o kontrolu, i s těmi, kdo si to zaslouží.",
+      "lore": "Jedinečný Temný meč (Darksaber) vytvořil Tarre Vizsla, první mandalorianský Jedi. Stal se symbolem práva vládnout Mandaloru a podle tradice se získává v souboji."
+    }
+  },
+  "wielders": {
+    "obiWanKenobi": "Obi-Wan Kenobi",
+    "anakinSkywalker": "Anakin Skywalker",
+    "yoda": "Yoda",
+    "quiGonJinn": "Qui-Gon Jinn",
+    "lukeSkywalker": "Luke Skywalker",
+    "maceWindu": "Mace Windu",
+    "jediTempleGuards": "Strážci chrámu Jedi",
+    "rey": "Rey",
+    "yaddle": "Yaddle",
+    "ploKoon": "Plo Koon",
+    "darthVader": "Darth Vader",
+    "darthMaul": "Darth Maul",
+    "ahsokaTano": "Ahsoka Tano",
+    "tarreVizsla": "Tarre Vizsla",
+    "boKatanKryze": "Bo-Katan Kryze",
+    "dinDjarin": "Din Djarin"
+  },
+  "questions": {
+    "q01": {
+      "text": "Vstupuješ do křišťálové jeskyně na Ilumu, kde na tebe čeká tvůj kyberový krystal. Jak ho hledáš?",
+      "options": {
+        "a": "Jdu klidným tempem a cestou dohlížím na ostatní učně.",
+        "b": "Zastavím se, dýchám a nechám krystal, ať mě zavolá.",
+        "c": "Vyberu si temný tunel, kterému se všichni vyhýbají.",
+        "d": "Běžím za tím voláním, než zmizí."
+      }
+    },
+    "q02": {
+      "text": "Vchod do jeskyně zamrzá a uvnitř je ještě jeden učeň. Co uděláš?",
+      "options": {
+        "a": "Pošlu všechny pryč a zvládnu to po svém.",
+        "b": "Najdu něco, co led podepře a získá nám čas.",
+        "c": "Bez rozmýšlení se vrhnu zpátky dovnitř.",
+        "d": "Klidně zavolám a vyvedu ho ven svým hlasem."
+      }
+    },
+    "q03": {
+      "text": "Jeskyně ti ukáže tvůj největší strach. Co vidíš?",
+      "options": {
+        "a": "Někoho, kdo dal na mou radu a zničilo ho to.",
+        "b": "Sebe, jak musím být někým, kým nejsem.",
+        "c": "Sebe, jak přicházím pozdě na záchranu přátel.",
+        "d": "Sebe, bez jakékoli moci."
+      }
+    },
+    "q04": {
+      "text": "Huyang, starý droid, který učí stavbu světelných mečů, otevírá zásuvky s díly. Co postavíš?",
+      "options": {
+        "a": "Jednoduchý, lehký jílec bez čehokoli zbytečného.",
+        "b": "Impozantní jílec, který vzbuzuje respekt.",
+        "c": "Přesný jílec, vyladěný, dokud každý díl nesedí.",
+        "d": "Jílec s malým dílem od každého z mých přátel, každý získaný výměnou."
+      }
+    },
+    "q05": {
+      "text": "Krystal ti bzučí v ruce. Co jako by říkal?",
+      "options": {
+        "a": "„Rosť a pomáhej růst ostatním.“",
+        "b": "„Stůj tam, kde ostatní nemohou.“",
+        "c": "„Ostatní půjdou za tebou.“",
+        "d": "„Nikdy se nedrž zpátky.“"
+      }
+    },
+    "q06": {
+      "text": "Které místo v chrámu Jedi na Coruscantu si oblíbíš?",
+      "options": {
+        "a": "Tichou věž vysoko nad dopravou.",
+        "b": "Jídelnu plnou hluku a přátel.",
+        "c": "Nejnižší patra, kde se skrývají stará tajemství.",
+        "d": "Archivy, včetně částí, kam je potřeba povolení."
+      }
+    },
+    "q07": {
+      "text": "Kterou formu boje se světelným mečem chceš ovládnout?",
+      "options": {
+        "a": "Ataru. Akrobatická, překvapivá a pořád v pohybu.",
+        "b": "Soresu. Obrana tak těsná, že jí nic neprojde.",
+        "c": "Vaapad. Usměrňuje vlastní temnotu, aniž by jí podlehla.",
+        "d": "Niman. Klidná a vyvážená, s prostorem pro Sílu."
+      }
+    },
+    "q08": {
+      "text": "Vedeš skupinu učňů ve cvičné bitvě. Jak ji pojmeš?",
+      "options": {
+        "a": "Víc než výhra mě zajímá, aby se nikomu nic nestalo.",
+        "b": "Zaútočím hned, než se druhá strana připraví.",
+        "c": "Každému dám pozici a jeden jasný rozkaz.",
+        "d": "Udělám past ze samotného cvičiště."
+      }
+    },
+    "q09": {
+      "text": "Kodex Jedi říká: „Není emocí, je mír.“ Co si o tom myslíš?",
+      "options": {
+        "a": "Mír musím najít po svém. Odříkat ho nestačí.",
+        "b": "Mír je lež. Sílu mi dává vášeň.",
+        "c": "Mír přichází, když emoce pochopíme, ne když je pohřbíme.",
+        "d": "Můžu cítit všechno, a přesto plnit svou povinnost vůči druhým."
+      }
+    },
+    "q10": {
+      "text": "Rada Jedi zakáže misi, které věříš. Co uděláš?",
+      "options": {
+        "a": "Řídím se vůlí Síly, i když Rada nesouhlasí.",
+        "b": "Pokud jsou moji přátelé v nebezpečí, stejně letím.",
+        "c": "Zeptám se na důvody a pak potichu pátrám na vlastní pěst.",
+        "d": "Budu stoupat, dokud taková rozhodnutí nebudou na mně."
+      }
+    },
+    "q11": {
+      "text": "Co o tobě říkají tví klonoví vojáci?",
+      "options": {
+        "a": "„Generál chodí první dovnitř a poslední ven.“",
+        "b": "„Generál zná naše jména a naslouchá nám.“",
+        "c": "„Nikdo nikdy neví, co si generál myslí.“",
+        "d": "„Generálův plán je vždycky útok.“"
+      }
+    },
+    "q12": {
+      "text": "Separatistická droidí armáda obklíčila vesnici. Jaký máš plán?",
+      "options": {
+        "a": "Postavit se jejich veliteli o samotě a skončit to tam.",
+        "b": "Sabotovat signál, který droidy řídí.",
+        "c": "Ukrást jeden z jejich tanků a improvizovat.",
+        "d": "Vyvést vesničany starými tunely, bez boje."
+      }
+    },
+    "q13": {
+      "text": "Tvůj padawan neuposlechne rozkaz a zachrání tím životy. Co mu řekneš?",
+      "options": {
+        "a": "„Vyprávěj mi, jak se to dalo poznat.“",
+        "b": "„Věř tomu instinktu, i když s tebou nesouhlasím.“",
+        "c": "„Naplňuje mě to hrdostí. Příště mě vezmi s sebou.“",
+        "d": "„Dobře. Důležité je vyhrát.“"
+      }
+    },
+    "q14": {
+      "text": "Máš volný večer na Coruscantu. Kde tě najdeme?",
+      "options": {
+        "a": "Někde, kde nikdo netuší, že patřím k Jediům.",
+        "b": "V Senátu, mezi lidmi se skutečnou mocí.",
+        "c": "V hangáru, jak s astromechem ladím svou stíhačku.",
+        "d": "V baru 79's, na oslavě s klony."
+      }
+    },
+    "q15": {
+      "text": "Zajmeš separatistického vůdce. Jak ho přiměješ mluvit?",
+      "options": {
+        "a": "Rozdělím se o jídlo a zeptám se ho na domov.",
+        "b": "Slíbím spravedlivý soud a myslím to vážně.",
+        "c": "Nabídnu dohodu, která pomůže mému dlouhodobému plánu.",
+        "d": "Nechám ho spatřit svůj hněv."
+      }
+    },
+    "q16": {
+      "text": "Rozkaz 66 zničil Řád Jedi. Kde se skrýváš?",
+      "options": {
+        "a": "Na vzdáleném měsíci, kde potichu pomáhám místním.",
+        "b": "Na pašerácké lodi s posádkou, která se stane mou rodinou.",
+        "c": "V podsvětí, všem na očích, mezi lovci odměn.",
+        "d": "Ve starých ruinách, kde zachraňuji zbytky vědění Jediů."
+      }
+    },
+    "q17": {
+      "text": "Co si necháš ze svého života Jediho?",
+      "options": {
+        "a": "Příběhy a svůj talent dostat se z průšvihu.",
+        "b": "Svou přísahu. Platí dál, i když Řád není.",
+        "c": "Svůj světelný meč, ukrytý, ale vždy na dosah.",
+        "d": "Každodenní meditaci. Síla je pořád se mnou."
+      }
+    },
+    "q18": {
+      "text": "Najdeš sithský holokron. Co s ním uděláš?",
+      "options": {
+        "a": "Nechám ho zavřený a pomůžu uzdravit místo, které otrávil.",
+        "b": "Otevřu ho. Moc je moc.",
+        "c": "Zamknu ho a budu ho hlídat, aby ho nikdo nepoužil.",
+        "d": "Velmi opatrně ho prozkoumám. Chci vědět, jak funguje."
+      }
+    },
+    "q19": {
+      "text": "Inkvizitor tě vystopuje. Co uděláš?",
+      "options": {
+        "a": "Odzbrojím ho a pak uzdravím krystaly v jeho čepeli.",
+        "b": "Bojuji až do konce. Vybral si špatný cíl.",
+        "c": "Promluvím k Jedimu, kterým kdysi byl.",
+        "d": "Odlákám ho od lidí, kteří mi dali úkryt."
+      }
+    },
+    "q20": {
+      "text": "Tvůj starý mistr přešel na temnou stranu. Jak se mu postavíš?",
+      "options": {
+        "a": "Přiznám, že chápu, proč padl, a proč já ne.",
+        "b": "Připomenu mu dobré časy. Nevzdám to s ním.",
+        "c": "Než začnu jednat, zjistím, co ho změnilo.",
+        "d": "Porazím ho. Učeň musí překonat mistra."
+      }
+    },
+    "q21": {
+      "text": "Přidáš se k Rebelské alianci. Jakou práci si vezmeš?",
+      "options": {
+        "a": "Chránit konvoje s uprchlíky.",
+        "b": "Radit vůdcům a udržovat naději naživu.",
+        "c": "Dělat špiona, kterého znají jen pod krycím jménem.",
+        "d": "Létat v čele každého útoku."
+      }
+    },
+    "q22": {
+      "text": "Selže ti hyperpohon a blíží se hvězdný destruktor. Co uděláš?",
+      "options": {
+        "a": "Zavolám destruktor a zkusím na kapitána blafovat.",
+        "b": "Přesměruji energii a opravím to. Tuhle loď znám.",
+        "c": "Zamířím rovnou do nejbližšího pole asteroidů.",
+        "d": "Uklidním posádku a spolehnu se na Sílu."
+      }
+    },
+    "q23": {
+      "text": "Hlídka stormtrooperů chce, ať jí předáš vyděšené dítě. Jak zareaguješ?",
+      "options": {
+        "a": "Použiji jemný myšlenkový trik a hlídka jde dál.",
+        "b": "Naoko souhlasím a pak s dítětem zmizím.",
+        "c": "Postavím se před dítě a zažehnu světelný meč.",
+        "d": "Postarám se, aby tahle hlídka už nikdy nikomu nehrozila."
+      }
+    },
+    "q24": {
+      "text": "Mise selhala a Impérium zvítězilo. Jak strávíš noc?",
+      "options": {
+        "a": "O samotě pod hvězdami, kde nechám smutek projít.",
+        "b": "Plánováním útoku, za který draze zaplatí.",
+        "c": "Procházením mise, dokud nenajdu chybu.",
+        "d": "U ohně se všemi, s příběhy o těch, které jsme ztratili."
+      }
+    },
+    "q25": {
+      "text": "Impérium útočí na základnu Echo na Hothu. Pro co se vrátíš?",
+      "options": {
+        "a": "Pro tauntauny, na které všichni zapomněli.",
+        "b": "Pro každého, kdo je ještě uvnitř, ať je to jakkoli nebezpečné.",
+        "c": "Pro bitevní plány. Bez nich válku prohrajeme.",
+        "d": "Pro nic. Zůstanu a postavím se tomu, kdo útok vede."
+      }
+    },
+    "q26": {
+      "text": "Válka skončila. Kde se usadíš?",
+      "options": {
+        "a": "V chrámu v zasněžených horách, otevřeném všem, kdo potřebují uzdravit.",
+        "b": "Ve vesnici v korunách stromů na Endoru, kde oslava nikdy úplně nekončí.",
+        "c": "Na Nar Shaddaa, kde světla města nikdy nezhasnou.",
+        "d": "V dílně plné droidů, hvězdných map a rozdělaných projektů."
+      }
+    },
+    "q27": {
+      "text": "Síla ti ukáže temnou vizi budoucnosti. Co uděláš?",
+      "options": {
+        "a": "Vydám se hledat místo, které mi ukázala.",
+        "b": "Připravím se bránit lidi, které v ní vidím.",
+        "c": "Podívám se hlouběji, i na to, co mě děsí.",
+        "d": "Nechám ji plynout. Budoucnost je vždy v pohybu."
+      }
+    },
+    "q28": {
+      "text": "Sithský lord nabídne, že tě bude učit. Co tě láká nejvíc?",
+      "options": {
+        "a": "Skoro nic. Cenu temné strany už znám.",
+        "b": "Svoboda cítit všechno a neomlouvat se.",
+        "c": "Moc ukončit chaos a nastolit řád.",
+        "d": "Tajemství, o která by se žádný Jedi nepodělil."
+      }
+    },
+    "q29": {
+      "text": "Holokron bude o tobě vyprávět budoucím Jediům. Co má říct?",
+      "options": {
+        "a": "„Tento Jedi opustil danou cestu a našel lepší.“",
+        "b": "„Tohoto Jediho nikdy nikdo neporazil.“",
+        "c": "„Toto učení nás vede dodnes.“",
+        "d": "„Když na tom záleželo, tento Jedi nechyběl.“"
+      }
+    },
+    "q30": {
+      "text": "Nastal mír a ty ještě jednou zažehneš svůj světelný meč. Co cítíš?",
+      "options": {
+        "a": "Světlo a tmu v sobě, konečně v rovnováze.",
+        "b": "Radost, jako při setkání se starým přítelem.",
+        "c": "Tichou jistotu. Ta práce se vyplatila.",
+        "d": "Osud. Vždycky měl být můj."
+      }
+    }
+  }
+}

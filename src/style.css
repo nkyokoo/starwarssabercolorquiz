@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Chakra+Petch&family=Changa&family=Play&family=Rajdhani:wght@500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-ground: #000;
+  --color-ink: #fff;
+  --color-soft: #c1dee8;
+  --color-accent: #56c6e8;
+  --color-control: #0a7399;
+  --color-edge: #054e68;
+  --inset-shadow-control: inset 0 3px 4px #00000040;
+  /* Audiowide only has Latin letters. Play adds Cyrillic and Greek, Chakra Petch Thai,
+     Rajdhani Hindi and Changa Arabic. Chinese, Japanese and Korean use the system font. */
+  --font-sans: Audiowide, Play, 'Chakra Petch', Rajdhani, Changa, 'Segoe UI', sans-serif;
+
+  /* The design uses each font's own line height at every text size. */
+  --text-sm--line-height: normal;
+  --text-base--line-height: normal;
+  --text-lg--line-height: normal;
+  --text-xl--line-height: normal;
+
+  /* Only seen when the browser cannot draw the starfield, see components/StarField.vue. */
+  --background-image-stars:
+    radial-gradient(1px 1px at 20px 30px, #fff9, transparent),
+    radial-gradient(1px 1px at 140px 90px, #fff6, transparent),
+    radial-gradient(1.5px 1.5px at 230px 190px, #fff8, transparent),
+    radial-gradient(1px 1px at 80px 240px, #fff5, transparent);
+}
+
+/* Inline, because --blade is set on each saber and not on the page. */
+@theme inline {
+  --background-image-blade-x: linear-gradient(var(--blade), #fff 35% 65%, var(--blade));
+  --shadow-blade: 0 0 10px var(--blade), 0 0 32px var(--blade);
+  --shadow-darksaber: 0 0 0 2px #f1f4fb, 0 0 12px #cfd8ee, 0 0 30px #8f9cbd;
+}
+
+/* The cut-corner shapes, with the values from the Figma file. Each radius is the width and
+   height of a cut. Browsers without `corner-shape` round these two corners instead. */
+@utility surface-button {
+  border: 1px solid var(--color-edge);
+  border-radius: 13.5px 0 15.5px / 16.4px 0 13.5px;
+  corner-shape: bevel;
+  background-color: --alpha(var(--color-control) / 43%);
+  box-shadow:
+    0 0 4.3px --alpha(var(--color-control) / 70%),
+    0 4px 4px #00000040;
+}
+/* Wider controls have wider cuts. Use it together with surface-button. */
+@utility surface-wide {
+  border-radius: 21.6px 0 24.8px / 16.4px 0 13.5px;
+}
+@utility surface-disabled {
+  border-color: #053143;
+  box-shadow: none;
+}
+@utility surface-option {
+  border: 1px solid --alpha(var(--color-control) / 70%);
+  border-radius: 27.5px 0 41px / 34.5px 0 28.5px;
+  corner-shape: bevel;
+  background-color: --alpha(var(--color-control) / 21%);
+  box-shadow:
+    0 0 4px #00000040,
+    0 4px 4px #00000040;
+}
+@utility surface-option-selected {
+  border-color: var(--color-accent);
+  background-color: --alpha(var(--color-control) / 43%);
+}
+
+/* Audiowide lacks some letters of these languages, so use one font for the whole text. */
+:root:is(:lang(ro), :lang(vi)) {
+  --font-sans: 'Chakra Petch', sans-serif;
+}
+
+/* Break lines between words instead of inside them. */
+:root:lang(ja) {
+  line-break: strict;
+  word-break: auto-phrase;
+}
+:root:lang(ko) {
+  word-break: keep-all;
+}

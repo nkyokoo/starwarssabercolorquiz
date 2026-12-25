@@ -1,0 +1,408 @@
+{
+  "ui": {
+    "pageTitle": "Ljussabelsquiz",
+    "pageDescription": "Svara på 30 frågor och ta reda på vilken av 8 ljussabelsfärger som passar din personlighet. Ett gratis, inofficiellt quiz för Star Wars-fans.",
+    "language": "Språk",
+    "introTitle": "Vilken färg har din ljussabel?",
+    "disclaimer": "Färgerna är inspirerade av Star Wars-universumet. Quizet gör sitt bästa för att hitta din färg, men kom ihåg att det bara är en uppskattning.",
+    "sourceCode": "Koden finns på {link}.",
+    "start": "Starta quizet",
+    "progress": "Fråga {current} av {total}",
+    "back": "Tillbaka",
+    "next": "Nästa",
+    "seeResult": "Se din ljussabel",
+    "restart": "Börja om",
+    "restartWarning": "Då raderas dina svar.",
+    "restartConfirm": "Radera och börja om",
+    "restartCancel": "Fortsätt quizet",
+    "closeSecond": "{traits}, {touch}",
+    "strength": "Din styrka",
+    "challenge": "Din utmaning",
+    "lore": "Historien bakom",
+    "wielders": "Bärs av",
+    "legends": "{name} (Legends)",
+    "ranking": "Så väl passar du ihop med varje färg",
+    "rankingNote": "Varje färg får sin egen poäng, så siffrorna blir inte 100 % tillsammans.",
+    "again": "Gör quizet igen"
+  },
+  "chapters": {
+    "gathering": "Kristallsökandet",
+    "temple": "Jeditemplet",
+    "cloneWars": "Klonkrigen",
+    "fall": "Ordens fall",
+    "rebellion": "Upproret",
+    "destiny": "Ditt öde"
+  },
+  "colors": {
+    "blue": {
+      "name": "Blå",
+      "title": "Väktaren",
+      "traits": "modig, lojal, principfast",
+      "touch": "med en gnutta blått",
+      "description": "Du kliver fram när andra tar ett steg tillbaka. Precis som jediväktarna ser du din klinga som en sköld för andra, och du håller ditt ord även när det kostar.",
+      "strength": "Du står stadigt när det gäller som mest.",
+      "challenge": "Du bär på bördor som aldrig bara var dina.",
+      "lore": "Blått är en av de vanligaste klingfärgerna bland jedi. I Legends är det jediväktarnas färg. De ägnade sig åt strid och åt att försvara andra."
+    },
+    "green": {
+      "name": "Grön",
+      "title": "Konsuln",
+      "traits": "tålmodig, klok, empatisk",
+      "touch": "med en gnutta grönt",
+      "description": "Du försöker förstå innan du försöker vinna. Precis som jedikonsulerna litar du mer på Kraften än på klingan, och ofta blir det lugnt i ett rum bara för att du är där.",
+      "strength": "Du ser människan bakom problemet.",
+      "challenge": "Du kan vänta så länge på klarhet att ögonblicket går förbi.",
+      "lore": "Grönt är, tillsammans med blått, den färg man oftast ser hos jedi. I Legends är det jedikonsulernas färg. De föredrog diplomati och studier av Kraften."
+    },
+    "purple": {
+      "name": "Lila",
+      "title": "Gränsgångaren",
+      "traits": "komplex, intensiv, självständig",
+      "touch": "med en gnutta lila",
+      "description": "Du känner dig hemma nära gränsen mellan ljus och mörker. Du känner dina egna skuggor och drar nytta av dem, du följer din egen kod och du säger det som andra bara tänker.",
+      "strength": "Du kan rymma två sanningar samtidigt.",
+      "challenge": "Du håller folk på avstånd och undrar sedan varför de känns så långt borta.",
+      "lore": "Lila är ovanligt. Den mest kända bäraren, Mace Windu, stred med Vaapad, en stridsform som gör det inre mörkret till ett vapen för ljuset. Fans ser ofta färgen som en balans mellan de två sidorna."
+    },
+    "yellow": {
+      "name": "Gul",
+      "title": "Vaktposten",
+      "traits": "påhittig, nyfiken, noggrann",
+      "touch": "med en gnutta gult",
+      "description": "Du vill veta hur saker och ting egentligen fungerar. Precis som jedivaktposterna förenar du Kraften med praktiska färdigheter, och du löser med förberedelser det som andra försöker lösa med våld.",
+      "strength": "Du har nästan alltid en plan, och en till i reserv.",
+      "challenge": "Du har lättare att lita på bevisen än på ditt hjärta.",
+      "lore": "Jeditemplets maskerade vakter bar gula klingor, och Rey byggde en egen. I Legends är det jedivaktposternas färg. De förenade Kraften med färdigheter som teknik och konsten att röra sig obemärkt."
+    },
+    "orange": {
+      "name": "Orange",
+      "title": "Vägsökaren",
+      "traits": "varm, spontan, optimistisk",
+      "touch": "med en gnutta orange",
+      "description": "Du följer Kraften vart den än leder, och du samlar på dig vänner längs vägen. Precis som vägsökarna litar du mer på din egen väg än på en uppdragsgenomgång, och du skrattar åt dåliga odds.",
+      "strength": "Du gör tunga dagar lättare för alla omkring dig.",
+      "challenge": "Ibland hoppar du innan du har sett efter var marken är.",
+      "lore": "Orange är mycket ovanligt och har ingen fast betydelse i kanon. Det här quizet kopplar färgen till vägsökarna (Wayseekers), jedi som reser på egen hand dit Kraften leder dem i stället för att ta order från Rådet."
+    },
+    "red": {
+      "name": "Röd",
+      "title": "Sithen",
+      "traits": "passionerad, driven, orädd",
+      "touch": "med en gnutta rött",
+      "description": "Du känner allt fullt ut och förvandlar det till styrka. Du vet vad du vill, du säger det rakt ut, och hinder brukar ångra att de kom i din väg. Genom passion får du styrka.",
+      "strength": "Din vilja rubbar sådant som ingen annan kunde rubba.",
+      "challenge": "Du kan vinna striden men förlora dem du stred för.",
+      "lore": "Kyberkristaller är inte röda av naturen. Den som använder den mörka sidan fyller kristallen med ilska, rädsla och hat tills den ”blöder” och blir röd."
+    },
+    "white": {
+      "name": "Vit",
+      "title": "Helaren",
+      "traits": "lugn, förlåtande, trygg",
+      "touch": "med en gnutta vitt",
+      "description": "Du har gått igenom en hel del, och du valde att bli mildare. Precis som Ahsoka lyssnar du på ditt eget samvete före någon order, och du lagar det som andra lämnar trasigt.",
+      "strength": "Du kan släppa taget utan att ge upp.",
+      "challenge": "Du drar dig undan när du kunde be om hjälp.",
+      "lore": "Efter att ha lämnat Jediorden besegrade Ahsoka Tano en inkvisitor och renade kristallerna från inkvisitorns röda ljussabel. När de hade läkt blev de vita."
+    },
+    "black": {
+      "name": "Svart",
+      "title": "Mand'aloren",
+      "traits": "strategisk, bestämd, ambitiös",
+      "touch": "med en gnutta svart",
+      "description": "Din klinga är Darksabern, och du är som gjord för att leda. Du tänker flera drag framåt, du tar ansvar för resultatet och du bygger sådant som ska hålla.",
+      "strength": "Folk vänder sig till dig när ingen vet vad som ska göras.",
+      "challenge": "Du har svårt att dela på kontrollen, även med dem som har förtjänat det.",
+      "lore": "Det finns bara en Darksaber. Den skapades av Tarre Vizsla, den första mandalorianska jedin. Den blev en symbol för rätten att styra Mandalore, och enligt traditionen vinner man den i strid."
+    }
+  },
+  "wielders": {
+    "obiWanKenobi": "Obi-Wan Kenobi",
+    "anakinSkywalker": "Anakin Skywalker",
+    "yoda": "Yoda",
+    "quiGonJinn": "Qui-Gon Jinn",
+    "lukeSkywalker": "Luke Skywalker",
+    "maceWindu": "Mace Windu",
+    "jediTempleGuards": "Jeditemplets vakter",
+    "rey": "Rey",
+    "yaddle": "Yaddle",
+    "ploKoon": "Plo Koon",
+    "darthVader": "Darth Vader",
+    "darthMaul": "Darth Maul",
+    "ahsokaTano": "Ahsoka Tano",
+    "tarreVizsla": "Tarre Vizsla",
+    "boKatanKryze": "Bo-Katan Kryze",
+    "dinDjarin": "Din Djarin"
+  },
+  "questions": {
+    "q01": {
+      "text": "Du går in i kristallgrottan på Ilum för att hitta din kyberkristall. Hur letar du?",
+      "options": {
+        "a": "Jag håller jämn takt och ser till de andra adepterna på vägen.",
+        "b": "Jag stannar, andas och låter kristallen kalla på mig.",
+        "c": "Jag tar den mörka tunneln som alla andra undvek.",
+        "d": "Jag springer mot kallelsen innan den hinner försvinna."
+      }
+    },
+    "q02": {
+      "text": "Grottans ingång håller på att frysa igen, och en annan adept är kvar där inne. Vad gör du?",
+      "options": {
+        "a": "Skickar iväg alla andra och löser det på egen hand.",
+        "b": "Hittar något att kila fast i isen, så att vi vinner tid.",
+        "c": "Rusar in igen utan att tänka efter.",
+        "d": "Ropar lugnt och leder adepten tillbaka med min röst."
+      }
+    },
+    "q03": {
+      "text": "Grottan visar dig en syn av din största rädsla. Vad ser du?",
+      "options": {
+        "a": "Någon som följde mitt råd och gick under på grund av det.",
+        "b": "Mig själv, när jag tvingas bli någon jag inte är.",
+        "c": "Mig själv, när jag kommer för sent för att rädda mina vänner.",
+        "d": "Mig själv, maktlös."
+      }
+    },
+    "q04": {
+      "text": "Huyang, den gamla droiden som lär ut hur man bygger ljussablar, öppnar sina lådor med delar. Vad bygger du?",
+      "options": {
+        "a": "Ett enkelt, lätt fäste utan något onödigt.",
+        "b": "Ett imponerande fäste som kräver respekt.",
+        "c": "Ett exakt fäste, finjusterat tills varje del passar.",
+        "d": "Ett fäste med en liten del som jag har bytt till mig från var och en av mina vänner."
+      }
+    },
+    "q05": {
+      "text": "Din kristall surrar i handen. Vad verkar den säga?",
+      "options": {
+        "a": "”Väx, och hjälp andra att växa.”",
+        "b": "”Stå där andra inte kan stå.”",
+        "c": "”Andra kommer att följa dig.”",
+        "d": "”Håll aldrig igen.”"
+      }
+    },
+    "q06": {
+      "text": "Vilken del av Jeditemplet på Coruscant blir din favorit?",
+      "options": {
+        "a": "En stilla spira, högt ovanför trafiken.",
+        "b": "Matsalen, full av sorl och vänner.",
+        "c": "De lägsta nivåerna, där de gamla hemligheterna förvaras.",
+        "d": "Arkiven, även de delar jag behöver tillstånd för att besöka."
+      }
+    },
+    "q07": {
+      "text": "Vilken ljussabelsform vill du bemästra?",
+      "options": {
+        "a": "Ataru. Akrobatisk, överraskande och alltid i rörelse.",
+        "b": "Soresu. Ett försvar så tätt att ingenting tar sig igenom.",
+        "c": "Vaapad. Den använder ditt eget mörker utan att ge efter för det.",
+        "d": "Niman. Lugn och balanserad, med plats för Kraften."
+      }
+    },
+    "q08": {
+      "text": "Du leder en grupp adepter i en övningsstrid. Hur lägger du upp det?",
+      "options": {
+        "a": "Det är viktigare för mig att ingen blir skadad än vem som vinner.",
+        "b": "Jag anfaller direkt, innan den andra sidan är redo.",
+        "c": "Jag ger alla en position och en enda tydlig order.",
+        "d": "Jag gör själva träningssalen till en fälla."
+      }
+    },
+    "q09": {
+      "text": "Jedikoden säger: ”Det finns ingen känsla, det finns frid.” Vad tänker du om det?",
+      "options": {
+        "a": "Frid är något jag måste hitta själv. Jag kan inte bara rabbla upp den.",
+        "b": "Frid är en lögn. Det är passionen som gör mig stark.",
+        "c": "Frid kommer av att förstå sina känslor, inte av att begrava dem.",
+        "d": "Jag kan känna allt och ändå göra min plikt mot andra."
+      }
+    },
+    "q10": {
+      "text": "Jedirådet förbjuder ett uppdrag som du tror på. Vad gör du?",
+      "options": {
+        "a": "Jag följer Kraftens vilja, även när Rådet inte håller med.",
+        "b": "Jag ger mig av ändå om mina vänner är i fara.",
+        "c": "Jag frågar efter skälen och undersöker sedan saken själv i det tysta.",
+        "d": "Jag arbetar mig uppåt tills sådana beslut är mina att fatta."
+      }
+    },
+    "q11": {
+      "text": "Vad säger dina klonsoldater om dig?",
+      "options": {
+        "a": "”Generalen är först in och sist ut.”",
+        "b": "”Generalen kan våra namn, och lyssnar.”",
+        "c": "”Ingen vet någonsin vad generalen tänker.”",
+        "d": "”Generalens plan är alltid att storma fram.”"
+      }
+    },
+    "q12": {
+      "text": "En av separatisternas droidarméer omringar en by. Vad är din plan?",
+      "options": {
+        "a": "Möter deras befälhavare på egen hand och avslutar det hela där.",
+        "b": "Saboterar signalen som styr droiderna.",
+        "c": "Stjäl en av deras stridsvagnar och improviserar.",
+        "d": "Leder ut byborna genom de gamla tunnlarna, utan strid."
+      }
+    },
+    "q13": {
+      "text": "Din padawan trotsar en order, och det räddar liv. Vad säger du?",
+      "options": {
+        "a": "”Berätta hur du visste det.”",
+        "b": "”Lita på den instinkten, även när jag inte håller med.”",
+        "c": "”Jag är stolt över dig. Ta med mig nästa gång.”",
+        "d": "”Bra. Det är segern som räknas.”"
+      }
+    },
+    "q14": {
+      "text": "Du har en ledig kväll på Coruscant. Var hittar vi dig?",
+      "options": {
+        "a": "Någonstans där ingen vet att jag är jedi.",
+        "b": "I senaten, där jag träffar dem som har den verkliga makten.",
+        "c": "I hangaren, där jag trimmar mitt jaktskepp tillsammans med min astromech-droid.",
+        "d": "På 79's, där jag firar med klonerna."
+      }
+    },
+    "q15": {
+      "text": "Du tar en separatistledare till fånga. Hur får du fången att prata?",
+      "options": {
+        "a": "Jag delar en måltid med fången och frågar om livet där hemma.",
+        "b": "Jag lovar en rättvis rättegång, och jag menar det.",
+        "c": "Jag erbjuder en uppgörelse som gynnar min långsiktiga plan.",
+        "d": "Jag låter min ilska synas."
+      }
+    },
+    "q16": {
+      "text": "Order 66 har förintat Jediorden. Var gömmer du dig?",
+      "options": {
+        "a": "På en avlägsen måne, där jag i det tysta hjälper dem som bor där.",
+        "b": "På ett smugglarskepp, med en besättning som blir min familj.",
+        "c": "I den undre världen, mitt framför näsan på prisjägarna.",
+        "d": "I uråldriga ruiner, där jag räddar det som finns kvar av Jediordens kunskap."
+      }
+    },
+    "q17": {
+      "text": "Vad håller du fast vid från ditt liv som jedi?",
+      "options": {
+        "a": "Berättelserna, och min talang för att ta mig ur knipor.",
+        "b": "Min ed. Den gäller fortfarande, även om Orden är borta.",
+        "c": "Min ljussabel, gömd men alltid inom räckhåll.",
+        "d": "Den dagliga meditationen. Kraften är fortfarande med mig."
+      }
+    },
+    "q18": {
+      "text": "Du hittar en sithholokron. Vad gör du med den?",
+      "options": {
+        "a": "Lämnar den stängd och hjälper till att läka platsen som den har förgiftat.",
+        "b": "Öppnar den. Makt är makt.",
+        "c": "Låser in den och vaktar den själv, så att ingen annan kan använda den.",
+        "d": "Studerar den, mycket försiktigt. Jag vill veta hur den fungerar."
+      }
+    },
+    "q19": {
+      "text": "En inkvisitor spårar upp dig. Vad gör du?",
+      "options": {
+        "a": "Avväpnar inkvisitorn och helar sedan kristallerna i klingan.",
+        "b": "Kämpar in i det sista. Inkvisitorn har valt fel måltavla.",
+        "c": "Talar till den jedi som inkvisitorn en gång var.",
+        "d": "Lockar bort inkvisitorn från dem som gav mig skydd."
+      }
+    },
+    "q20": {
+      "text": "Din gamla mästare har gått över till den mörka sidan. Hur möter du din mästare?",
+      "options": {
+        "a": "Jag erkänner att jag förstår fallet, och varför jag själv inte föll.",
+        "b": "Jag påminner om de goda dagarna. Jag vägrar att ge upp hoppet om min mästare.",
+        "c": "Jag tar reda på vad som låg bakom innan jag agerar.",
+        "d": "Jag besegrar min mästare. Eleven måste överträffa mästaren."
+      }
+    },
+    "q21": {
+      "text": "Du går med i Rebellalliansen. Vilken uppgift tar du?",
+      "options": {
+        "a": "Att skydda konvojerna med flyktingar.",
+        "b": "Att ge ledarna råd och hålla hoppet vid liv.",
+        "c": "Att arbeta som spion, känd endast under ett kodnamn.",
+        "d": "Att flyga det främsta jaktskeppet i varje anfall."
+      }
+    },
+    "q22": {
+      "text": "Din hyperdrift lägger av medan en Star Destroyer närmar sig. Vad gör du?",
+      "options": {
+        "a": "Anropar Star Destroyern och bluffar kaptenen.",
+        "b": "Leder om strömmen och lagar den. Jag kan det här skeppet.",
+        "c": "Flyger rakt in i närmaste asteroidfält.",
+        "d": "Lugnar besättningen och litar på Kraften."
+      }
+    },
+    "q23": {
+      "text": "En patrull stormtrupper kräver att du lämnar över ett skrämt barn. Hur reagerar du?",
+      "options": {
+        "a": "Jag använder ett milt tankeknep, och patrullen går vidare.",
+        "b": "Jag låtsas gå med på det och försvinner sedan med barnet.",
+        "c": "Jag ställer mig framför barnet och tänder min ljussabel.",
+        "d": "Jag ser till att den patrullen aldrig hotar någon igen."
+      }
+    },
+    "q24": {
+      "text": "Uppdraget misslyckades och Imperiet segrade. Hur tillbringar du natten?",
+      "options": {
+        "a": "Ensam under stjärnorna, där jag ger sorgen plats.",
+        "b": "Med att planera anfallet som får dem att betala.",
+        "c": "Med att gå igenom uppdraget tills jag hittar felet.",
+        "d": "Vid elden med alla andra, där vi berättar historier om dem vi förlorade."
+      }
+    },
+    "q25": {
+      "text": "Imperiet anfaller Echobasen på Hoth. Vad går du tillbaka in för?",
+      "options": {
+        "a": "Tauntaunerna som alla andra glömde.",
+        "b": "Alla som är kvar där inne, hur farligt det än är.",
+        "c": "Stridsplanerna. Utan dem förlorar vi kriget.",
+        "d": "Ingenting. Jag stannar och möter den som leder anfallet."
+      }
+    },
+    "q26": {
+      "text": "Kriget är över. Var slår du dig ner?",
+      "options": {
+        "a": "I ett tempel bland snöklädda berg, öppet för alla som behöver läka.",
+        "b": "I en by i trädtopparna på Endor, där festen aldrig riktigt tar slut.",
+        "c": "På Nar Shaddaa, där stadens ljus aldrig slocknar.",
+        "d": "I en verkstad full av droider, stjärnkartor och halvfärdiga projekt."
+      }
+    },
+    "q27": {
+      "text": "Kraften visar dig en mörk syn av framtiden. Vad gör du?",
+      "options": {
+        "a": "Ger mig av för att hitta platsen som den visade mig.",
+        "b": "Förbereder mig på att försvara dem jag såg i den.",
+        "c": "Ser djupare, även in i det som skrämmer mig.",
+        "d": "Låter det vara. Framtiden är alltid i rörelse."
+      }
+    },
+    "q28": {
+      "text": "En sithlord erbjuder sig att lära upp dig. Vad lockar dig mest?",
+      "options": {
+        "a": "Väldigt lite. Jag har sett vad den mörka sidan kostar.",
+        "b": "Friheten att känna allt, utan att be om ursäkt.",
+        "c": "Makten att få slut på kaoset och skapa ordning.",
+        "d": "Hemligheterna som ingen jedi någonsin skulle dela med sig av."
+      }
+    },
+    "q29": {
+      "text": "En holokron ska berätta om dig för framtidens jedi. Vad ska den säga?",
+      "options": {
+        "a": "”Lämnade den utstakade vägen och fann en bättre.”",
+        "b": "”Blev aldrig besegrad av någon.”",
+        "c": "”Lämnade efter sig lärdomar som fortfarande vägleder oss.”",
+        "d": "”Klev fram när det gällde.”"
+      }
+    },
+    "q30": {
+      "text": "Freden har kommit, och du tänder din ljussabel en gång till. Vad känner du?",
+      "options": {
+        "a": "Ljuset och mörkret inom mig, äntligen i balans.",
+        "b": "Glädje, som om jag just hade träffat en gammal vän.",
+        "c": "Stilla visshet. Arbetet har gett resultat.",
+        "d": "Ödet. Det här skulle alltid bli mitt."
+      }
+    }
+  }
+}
