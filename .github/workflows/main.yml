@@ -31,7 +31,8 @@ jobs:
 
   deploy:
     name: Deploy
-    permissions: contents: write
+    permissions: 
+      contents: write
     needs: build
     runs-on: ubuntu-latest
     if: github.ref == 'refs/heads/main'
