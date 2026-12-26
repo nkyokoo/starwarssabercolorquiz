@@ -3,12 +3,14 @@
 An unofficial Star Wars fan quiz: answer 30 questions and find out which of 8 lightsaber colors
 fits your personality. It is a website made with Vue 3 and TypeScript, in 35 languages.
 
+**[Take the quiz](https://nkyokoo.github.io/starwarssabercolorquiz/)**
+
 ![Eight lightsabers, one in each of the quiz's colors](public/preview.png)
 
 - **Eight results:** blue, green, purple, yellow, orange, red, white and black (the Darksaber).
   Each comes with a description, its lore, who wielded it, and how well you matched every color.
 - **A story in six chapters,** from the Gathering on Ilum to the end of the war.
-- **Your language:** the quiz follows the browser's language, and a picker changes it at any time.
+- **Your language:** the quiz follows the browser's language, and you can change it at any time.
 - **Saved progress:** a reload continues where you left off.
 
 ## Run it
@@ -45,8 +47,10 @@ Every language has its own page, such as `/de/` or `/pt-BR/`. The main address s
 the visitor picked before, or else the browser's. Picking a language changes the address without a
 reload, so the answers stay.
 
-`seo.ts` makes these pages and their tags for search engines and link previews. The title and
-description are `pageTitle` and `pageDescription` in the language files, and the preview image is
+Search engines are told to list the main address for English, because `/en/` has the same text.
+
+`seo.ts` makes these pages and their tags for search engines and link previews. The title is
+`introTitle` and `pageTitle`, and the description is `pageDescription`, in the language files, and the preview image is
 `public/preview.png`.
 
 The link to the code on the start screen is `SOURCE_URL` in `src/App.vue`. Change it if you publish
@@ -57,7 +61,7 @@ your own version, or empty it to leave the link out.
 | Path | What is in it |
 | --- | --- |
 | `src/App.vue` | The start, question and result screens |
-| `src/components/` | Their parts, such as the blade, the language picker and the starfield |
+| `src/components/` | Their parts, such as the blade, the language list, the language box and the starfield |
 | `src/style.css` | Tailwind CSS theme: colors, fonts and the cut-corner shapes |
 | `src/data/` | The questions, the colors behind each answer, and the 8 results |
 | `src/locales/` | All text, one file per language |
@@ -200,7 +204,7 @@ All but `start` and `reset` return `false` when the action is not allowed.
 - `isReady`: `false` until the text has loaded, so English does not flash by first
 
 It takes two options: `storageKey` remembers the language picked with `setLocale`, and
-`initialLocale` starts in a set language. `languageNames` has each language's own name, for a picker.
+`initialLocale` starts in a set language. `languageNames` has each language's own name, for a language menu.
 
 The types in `src/types.ts` are exported too, for example `QuizResult`, `Question` and `ColorId`.
 

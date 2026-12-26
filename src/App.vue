@@ -4,6 +4,7 @@ import { computed, nextTick, ref, watch, watchEffect } from 'vue'
 import { format, languageTag, useLightsaberQuiz, useMessages } from '.'
 import type { Locale } from '.'
 import BaseButton from './components/BaseButton.vue'
+import LanguageList from './components/LanguageList.vue'
 import LanguagePicker from './components/LanguagePicker.vue'
 import QuestionCard from './components/QuestionCard.vue'
 import SaberBlade from './components/SaberBlade.vue'
@@ -36,10 +37,12 @@ const {
   locale, direction: textDirection, messages, isReady, setLocale,
 } = useMessages({ storageKey: 'lightsaber-quiz-language', initialLocale: addressLocale })
 
+const localeAddress = (id: Locale) => new URL(`${id}/`, home).href
+
 /** Switches language in place, so the answers stay, and shows that language's address. */
 async function pickLocale(wanted: Locale): Promise<boolean> {
   const shown = await setLocale(wanted)
-  if (shown) history.replaceState(null, '', new URL(`${wanted}/`, home))
+  if (shown) history.replaceState(null, '', localeAddress(wanted))
   return shown
 }
 
@@ -49,7 +52,7 @@ watchEffect(() => {
   if (!isReady.value) return
   document.documentElement.lang = language.value
   document.documentElement.dir = textDirection.value
-  document.title = ui.value.pageTitle
+  document.title = `${ui.value.introTitle} | ${ui.value.pageTitle}`
   document.querySelector('meta[name="description"]')?.setAttribute('content', ui.value.pageDescription)
 })
 
@@ -137,16 +140,19 @@ watch([status, () => currentQuestion.value?.id], async () => {
       <div class="my-[clamp(16px,4.7dvh,48px)] flex h-[35px] w-full max-w-[728px] items-center">
         <SaberShowcase class="w-full [--size:12px]" />
       </div>
-      <motion.div class="grid max-w-full justify-center gap-[clamp(12px,2.4dvh,24px)] min-[480px]:flex min-[480px]:flex-wrap min-[480px]:gap-6" v-bind="rise(0.05)">
-        <LanguagePicker class="max-[480px]:w-full" :label="ui.language" :locale="locale" :set-locale="pickLocale" />
+      <motion.div v-bind="rise(0.05)">
         <BaseButton variant="start" class="min-w-[200px]" @click="start">{{ ui.start }}</BaseButton>
       </motion.div>
       <motion.p class="mt-[clamp(16px,3.2dvh,32px)] max-w-[589px]" v-bind="rise(0.1)">
+        {{ ui.pageDescription }}
+      </motion.p>
+      <motion.p class="mt-4 max-w-[589px]" v-bind="rise(0.1)">
         {{ ui.disclaimer }}
         <template v-if="SOURCE_URL">
           {{ sourceText[0] }}<a :href="SOURCE_URL" class="text-accent underline hover:text-ink">GitHub</a>{{ sourceText[1] }}
         </template>
       </motion.p>
+      <LanguageList class="mt-12" :label="ui.language" :locale="locale" :address="localeAddress" @pick="pickLocale" />
     </main>
 
     <main

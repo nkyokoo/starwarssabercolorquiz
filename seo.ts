@@ -25,6 +25,12 @@ export function seo(siteUrl: string): Plugin {
   // The slash keeps the last folder of an address such as https://example.com/quiz.
   const home = siteUrl && new URL(siteUrl.replace(/\/*$/, '/')).href
 
+  /**
+   * The address search engines should list for a language. For English that is the main page,
+   * because they see the same text there as on `en/` and should not have to choose.
+   */
+  const listed = (locale: Locale) => (locale === 'en' ? home : `${home}${locale}/`)
+
   /** Fills in index.html for one language, or for the main page. */
   async function fillPage(html: string, locale?: Locale): Promise<string> {
     const { pageTitle, pageDescription, introTitle } = await readTexts(locale ?? 'en')
@@ -34,7 +40,7 @@ export function seo(siteUrl: string): Plugin {
       `<link rel="alternate" hreflang="${language}" href="${href}" />`
 
     const tags = [
-      `<title>${escape(pageTitle)}</title>`,
+      `<title>${escape(`${introTitle} | ${pageTitle}`)}</title>`,
       meta('name', 'description', pageDescription),
       meta('property', 'og:type', 'website'),
       meta('property', 'og:site_name', pageTitle),
@@ -43,10 +49,10 @@ export function seo(siteUrl: string): Plugin {
       meta('name', 'twitter:card', 'summary_large_image'),
     ]
     if (home) {
-      const address = locale ? `${home}${locale}/` : home
+      const address = listed(locale ?? 'en')
       tags.push(
         `<link rel="canonical" href="${address}" />`,
-        ...locales.map((other) => alternate(hreflang(other), `${home}${other}/`)),
+        ...locales.map((other) => alternate(hreflang(other), listed(other))),
         alternate('x-default', home),
         meta('property', 'og:url', address),
         meta('property', 'og:image', `${home}preview.png`),
@@ -93,13 +99,12 @@ export function seo(siteUrl: string): Plugin {
       }
 
       if (!home) return
-      const addresses = [home, ...locales.map((locale) => `${home}${locale}/`)]
       this.emitFile({
         type: 'asset',
         fileName: 'sitemap.xml',
         source: `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${addresses.map((address) => `  <url><loc>${address}</loc></url>`).join('\n')}
+${locales.map((locale) => `  <url><loc>${listed(locale)}</loc></url>`).join('\n')}
 </urlset>
 `,
       })
